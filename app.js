@@ -71,6 +71,11 @@ function sendCompressed(req, res, statusCode, contentType, bodyBuffer, cacheCont
   if (cacheControl) {
     res.setHeader('Cache-Control', cacheControl);
   }
+  if (req.method === 'HEAD') {
+    res.writeHead(statusCode);
+    res.end();
+    return;
+  }
   const acceptEncoding = String(req.headers['accept-encoding'] || '');
   if (acceptEncoding.includes('gzip') && bodyBuffer.length > 1024) {
     zlib.gzip(bodyBuffer, (err, compressed) => {
@@ -90,13 +95,56 @@ function sendCompressed(req, res, statusCode, contentType, bodyBuffer, cacheCont
   res.end(bodyBuffer);
 }
 
+function isAllowedQrTarget(rawUrl) {
+  try {
+    const parsed = new URL(rawUrl);
+    if (parsed.protocol !== 'http:' && parsed.protocol !== 'https:') {
+      return false;
+    }
+    const host = parsed.hostname.toLowerCase();
+    if (
+      host === 'lalolab.dev' ||
+      host.endsWith('.lalolab.dev') ||
+      host === 'localhost' ||
+      host === '127.0.0.1'
+    ) {
+      return true;
+    }
+    if (host === 'github.com' && parsed.pathname.toLowerCase().startsWith('/eduardomqz21')) {
+      return true;
+    }
+    return false;
+  } catch {
+    return false;
+  }
+}
+
 const server = http.createServer((req, res) => {
   const parsedUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
-  const pathname = decodeURIComponent(parsedUrl.pathname);
+  let pathname;
+  try {
+    pathname = decodeURIComponent(parsedUrl.pathname);
+  } catch {
+    sendCompressed(
+      req,
+      res,
+      400,
+      'application/json; charset=utf-8',
+      Buffer.from(JSON.stringify({ error: 'Bad Request' })),
+      'no-cache'
+    );
+    return;
+  }
 
   if (req.method !== 'GET' && req.method !== 'HEAD') {
-    res.writeHead(405, { 'Content-Type': 'application/json; charset=utf-8' });
-    res.end(JSON.stringify({ error: 'Method Not Allowed' }));
+    sendCompressed(
+      req,
+      res,
+      405,
+      'application/json; charset=utf-8',
+      Buffer.from(JSON.stringify({ error: 'Method Not Allowed' })),
+      'no-cache'
+    );
     return;
   }
 
@@ -134,7 +182,7 @@ const server = http.createServer((req, res) => {
         profile.brand?.url ||
         `${req.headers['x-forwarded-proto'] || 'http'}://${req.headers.host || 'localhost'}`;
       let targetUrl = fallbackUrl;
-      if (requested && /^https?:\/\/[^\s]{1,300}$/i.test(requested)) {
+      if (requested && requested.length <= 300 && isAllowedQrTarget(requested)) {
         targetUrl = requested;
       }
       QRCode.toString(targetUrl, {
@@ -169,10 +217,23 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  if (pathname.startsWith('/api/')) {
+    sendCompressed(
+      req,
+      res,
+      404,
+      'application/json; charset=utf-8',
+      Buffer.from(JSON.stringify({ error: 'Not Found' })),
+      'no-cache'
+    );
+    return;
+  }
+
   const relativePath = pathname === '/' ? '/index.html' : pathname;
   const resolvedPath = path.normalize(path.join(PUBLIC_DIR, relativePath));
+  const relPath = path.relative(PUBLIC_DIR, resolvedPath);
 
-  if (!resolvedPath.startsWith(PUBLIC_DIR)) {
+  if (relPath.startsWith('..') || path.isAbsolute(relPath)) {
     sendCompressed(req, res, 403, 'text/plain; charset=utf-8', Buffer.from('Forbidden'), 'no-cache');
     return;
   }

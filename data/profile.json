@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Eduardo Parra · LaloLab — Ingeniería de Software & Enlaces",
-    "description": "Hub personal, proyectos en producción, experiencia y canales oficiales de contacto de Eduardo Parra (LaloLab)."
+    "title": "Eduardo Parra · LaloLab — Software, Redes & Servidores",
+    "description": "Hub personal de Eduardo Parra Márquez (LaloLab): desarrollo full-stack, software de escritorio y móvil, redes, servidores, seguridad, CCTV y proyectos en producción."
   },
   "brand": {
     "name": "LaloLab",
@@ -9,37 +9,37 @@
     "monogram": "EP",
     "domain": "www.lalolab.dev",
     "url": "https://www.lalolab.dev",
-    "tagline": "Ingeniería de Software · Sistemas & Cloud"
+    "tagline": "Software Full-Stack · Redes, Servidores & Seguridad"
   },
   "identity": {
-    "fullName": "Eduardo Parra",
+    "fullName": "Eduardo Parra Márquez",
     "displayName": "Eduardo Parra",
-    "handle": "@lalolab.dev",
-    "role": "Desarrollador Full-Stack & Arquitecto de Sistemas",
-    "headline": "Construyo plataformas web rápidas, sistemas a medida e infraestructura en producción.",
-    "bio": "Apasionado por diseñar software limpio, escalable y pensado para resolver problemas reales. Combino desarrollo full-stack, despliegue en servidores propios y diseño de interfaces de alto nivel.",
-    "extendedBio": "Desde sistemas de punto de venta y plataformas de servicios hasta redes comunitarias e infraestructura auto-hospedada con túneles seguros, cada proyecto está diseñado con obsesión por el detalle, el rendimiento y la experiencia del usuario.",
+    "handle": "@Eduardomqz21",
+    "role": "Desarrollador Full-Stack · Redes, Servidores & Infraestructura",
+    "headline": "Construyo plataformas web, software de escritorio y móvil, e infraestructura de redes, servidores y seguridad en producción.",
+    "bio": "Estudiante de Ingeniería en Sistemas Computacionales en Guadalajara, México. Desarrollo software de principio a fin (web full-stack, .NET desktop y Android/Kotlin) y trabajo en instalación, configuración, monitoreo y seguridad de redes, servidores Linux y videovigilancia IP.",
+    "extendedBio": "Desde plataformas geoespaciales comunitarias y puntos de venta en producción hasta paneles táctiles USB, servidores auto-hospedados con Cloudflare Zero Trust y sistemas de cámaras CCTV, me enfoco en soluciones confiables, seguras y bien diseñadas.",
     "avatarUrl": "",
     "verified": true,
     "status": {
-      "label": "Disponible para proyectos",
+      "label": "Disponible para proyectos y colaboraciones",
       "active": true
     },
-    "location": "Jalisco, México",
+    "location": "Guadalajara, Jalisco, México",
     "timezone": "America/Mexico_City"
   },
   "highlights": [
     {
       "value": "Full-Stack",
-      "label": "Web, APIs & Bases de Datos"
+      "label": "Web, .NET Desktop & Android"
     },
     {
-      "value": "Self-Hosted",
-      "label": "Linux, Docker & Cloudflare"
+      "value": "Redes & Infra",
+      "label": "Servidores, Seguridad & CCTV"
     },
     {
       "value": "End-to-End",
-      "label": "Del concepto a producción"
+      "label": "Del código a producción"
     }
   ],
   "links": [
@@ -47,24 +47,66 @@
       "id": "github",
       "title": "GitHub",
       "subtitle": "Código fuente, repositorios y arquitectura",
-      "handle": "github.com/tu-usuario",
-      "url": "https://github.com",
+      "handle": "github.com/Eduardomqz21",
+      "url": "https://github.com/Eduardomqz21",
       "category": "Desarrollo",
       "icon": "github",
       "accent": "#e2e8f0",
       "featured": true,
-      "placeholder": true
+      "visible": true,
+      "placeholder": false
+    },
+    {
+      "id": "minidesk",
+      "title": "MiniDesk",
+      "subtitle": "Panel táctil USB para Windows (.NET 10 + Android)",
+      "handle": "github.com/Eduardomqz21/MiniDesk",
+      "url": "https://github.com/Eduardomqz21/MiniDesk",
+      "category": "Desarrollo",
+      "icon": "web",
+      "accent": "#818cf8",
+      "featured": true,
+      "visible": true,
+      "placeholder": false
+    },
+    {
+      "id": "petmap",
+      "title": "PetMap en Vivo",
+      "subtitle": "Plataforma de rescate y mapas geoespaciales",
+      "handle": "petmap.lalolab.dev",
+      "url": "https://petmap.lalolab.dev",
+      "category": "Proyectos",
+      "icon": "web",
+      "accent": "#34d399",
+      "featured": true,
+      "visible": true,
+      "placeholder": false
+    },
+    {
+      "id": "email",
+      "title": "Correo Electrónico",
+      "subtitle": "Propuestas, soporte técnico y colaboraciones",
+      "handle": "edy21_@outlook.com",
+      "url": "mailto:edy21_@outlook.com",
+      "category": "Contacto",
+      "icon": "mail",
+      "accent": "#a78bfa",
+      "featured": true,
+      "copyValue": "edy21_@outlook.com",
+      "visible": true,
+      "placeholder": false
     },
     {
       "id": "linkedin",
       "title": "LinkedIn",
       "subtitle": "Trayectoria profesional y colaboraciones",
-      "handle": "linkedin.com/in/tu-perfil",
-      "url": "https://linkedin.com",
+      "handle": "Próximamente",
+      "url": "https://www.linkedin.com",
       "category": "Profesional",
       "icon": "linkedin",
       "accent": "#38bdf8",
-      "featured": true,
+      "featured": false,
+      "visible": false,
       "placeholder": true
     },
     {
@@ -76,7 +118,8 @@
       "category": "Redes",
       "icon": "instagram",
       "accent": "#f472b6",
-      "featured": true,
+      "featured": false,
+      "visible": false,
       "placeholder": true
     },
     {
@@ -89,6 +132,7 @@
       "icon": "x",
       "accent": "#cbd5e1",
       "featured": false,
+      "visible": false,
       "placeholder": true
     },
     {
@@ -100,90 +144,110 @@
       "category": "Contacto",
       "icon": "whatsapp",
       "accent": "#34d399",
-      "featured": true,
-      "placeholder": true
-    },
-    {
-      "id": "email",
-      "title": "Correo Electrónico",
-      "subtitle": "Propuestas formales y proyectos a medida",
-      "handle": "contacto@lalolab.dev",
-      "url": "mailto:contacto@lalolab.dev",
-      "category": "Contacto",
-      "icon": "mail",
-      "accent": "#a78bfa",
       "featured": false,
-      "copyValue": "contacto@lalolab.dev",
+      "visible": false,
       "placeholder": true
     }
   ],
   "capabilities": [
     {
-      "title": "Aplicaciones Web Modernas",
-      "description": "Interfaces rápidas, responsivas y con estética editorial diseñadas para convertir y durar."
+      "title": "Desarrollo Web Full-Stack & APIs",
+      "description": "Plataformas y APIs REST modulares en Node.js, Express, EJS y Java con bases de datos PostgreSQL/PostGIS, MySQL y SQL Server."
     },
     {
-      "title": "Backend, APIs & Sistemas",
-      "description": "Arquitecturas robustas en Node.js y Python con bases de datos relacionales y alta disponibilidad."
+      "title": "Software de Escritorio & Móvil",
+      "description": "Aplicaciones Windows en C# / .NET 10 y clientes Android en Kotlin con comunicación USB/ADB de baja latencia."
     },
     {
-      "title": "Infraestructura & DevOps",
-      "description": "Servidores Linux, contenedores Docker, PM2, monitoreo automatizado y túneles Cloudflare Zero Trust."
+      "title": "Redes, Servidores & Seguridad",
+      "description": "Instalación, configuración, monitoreo y seguridad de redes; servidores Linux (Ubuntu LTS, PM2, Docker) y túneles Cloudflare Zero Trust."
     },
     {
-      "title": "Soluciones a Medida",
-      "description": "Digitalización completa de negocios: puntos de venta, reservas, paneles administrativos y automatización."
+      "title": "Videovigilancia IP & Soluciones a Medida",
+      "description": "Implementación de cámaras IP / CCTV, puntos de venta, catálogos web, paneles administrativos y automatización para negocios."
     }
   ],
   "stack": [
-    "JavaScript / TypeScript",
-    "Node.js",
-    "Python",
+    "JavaScript (ES6+)",
+    "Node.js / Express",
+    "C# / .NET 10",
+    "Kotlin / Android",
+    "Java",
     "HTML5 & CSS3",
-    "PostgreSQL / MySQL",
-    "Linux Server",
+    "PostgreSQL + PostGIS",
+    "MySQL / SQL Server",
+    "Redes & Monitoreo",
+    "Seguridad & Firewall",
+    "Linux Server & PM2",
     "Docker",
-    "Cloudflare Tunnels",
-    "PM2",
-    "Git & CI/CD",
-    "UI / UX Design",
-    "REST APIs"
+    "Cloudflare Zero Trust",
+    "Cámaras IP / CCTV"
   ],
   "projects": [
     {
-      "name": "EntreCortes",
-      "tagline": "Plataforma web de gestión y reservas",
-      "description": "Sistema web profesional en producción diseñado para experiencia de cliente ágil y administración centralizada.",
-      "url": "https://EntreCortes.lalolab.dev",
-      "domain": "EntreCortes.lalolab.dev",
-      "status": "En producción",
-      "tags": ["Node.js", "Web App", "Cloudflare"],
+      "name": "MiniDesk",
+      "tagline": "Panel táctil USB para escritorio Windows",
+      "description": "Convierte cualquier teléfono o tablet Android en un panel táctil de baja latencia con control de Spotify, audio, notificaciones y telemetría.",
+      "url": "https://github.com/Eduardomqz21/MiniDesk",
+      "domain": "github.com/Eduardomqz21/MiniDesk",
+      "status": "Open Source",
+      "tags": ["C# / .NET 10", "Kotlin", "USB / ADB"],
       "visible": true
     },
     {
       "name": "PetMap",
-      "tagline": "Red y mapa comunitario para mascotas",
-      "description": "Aplicación web interactiva enfocada en conectar a la comunidad con reportes, geolocalización y perfiles.",
-      "url": "https://PetMap.lalolab.dev",
-      "domain": "PetMap.lalolab.dev",
+      "tagline": "Red y mapa geoespacial comunitario de mascotas",
+      "description": "Plataforma en producción para rescate, identificación con credenciales QR y memorial digital con PostGIS, Leaflet y cifrado AES-256.",
+      "url": "https://petmap.lalolab.dev",
+      "domain": "petmap.lalolab.dev",
       "status": "En producción",
-      "tags": ["Full-Stack", "Mapas", "Tiempo real"],
+      "tags": ["PostGIS", "Leaflet", "AES-256"],
       "visible": true
     },
     {
       "name": "Novedades Ameyalli",
-      "tagline": "Sistema de Punto de Venta e Inventario",
-      "description": "Plataforma integral para control de inventario, ventas rápidas, reportes y operación diaria en negocio.",
+      "tagline": "Catálogo web, apartados y Punto de Venta",
+      "description": "Plataforma integral de comercio minorista con inventario en tiempo real, panel administrativo, SheetJS y cumplimiento LFPDPPP / ARCO.",
       "url": "https://novedadesameyalli.lalolab.dev",
       "domain": "novedadesameyalli.lalolab.dev",
       "status": "En producción",
-      "tags": ["POS", "Node.js", "Producción"],
+      "tags": ["Express 5", "POS", "SheetJS"],
+      "visible": true
+    },
+    {
+      "name": "Tauro Web",
+      "tagline": "Portal administrativo de consulta y pagos",
+      "description": "Sistema web y API REST para gestión de contribuyentes, adeudos, pagos e historial de auditoría sobre SQL Server (T-SQL) y JWT.",
+      "url": "https://github.com/Eduardomqz21/Tauro_Web",
+      "domain": "github.com/Eduardomqz21/Tauro_Web",
+      "status": "Repositorio",
+      "tags": ["Node.js", "SQL Server", "JWT"],
+      "visible": true
+    },
+    {
+      "name": "Tecnologías Web",
+      "tagline": "Guía práctica progresiva Full-Stack",
+      "description": "Repositorio didáctico paso a paso desde HTML5, CSS3 y Bootstrap 5 hasta servidores Node.js conectados a MySQL 8.",
+      "url": "https://github.com/Eduardomqz21/Tecnologias",
+      "domain": "github.com/Eduardomqz21/Tecnologias",
+      "status": "Guía Open Source",
+      "tags": ["HTML5 / CSS3", "Bootstrap", "MySQL"],
+      "visible": true
+    },
+    {
+      "name": "EntreCortes",
+      "tagline": "Hosting y despliegue LaloLab · App por @J-andonaegui",
+      "description": "Aplicación web de catering y API REST desarrollada por @J-andonaegui, desplegada y operada en infraestructura de servidor LaloLab.",
+      "url": "https://entrecortes.lalolab.dev",
+      "domain": "entrecortes.lalolab.dev",
+      "status": "Hosting LaloLab",
+      "tags": ["Hosting", "Cloudflare", "@J-andonaegui"],
       "visible": true
     }
   ],
   "contact": {
-    "email": "contacto@lalolab.dev",
+    "email": "edy21_@outlook.com",
     "phone": "",
-    "availabilityNote": "Respondo normalmente en menos de 24 horas para nuevos proyectos, consultoría técnica o colaboraciones."
+    "availabilityNote": "Respondo normalmente en menos de 24 horas para proyectos de desarrollo, redes, servidores, videovigilancia o colaboraciones."
   }
 }

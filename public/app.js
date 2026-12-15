@@ -216,6 +216,11 @@
     bar.innerHTML = '';
 
     const categories = ['Todos', ...Array.from(new Set(links.map((l) => l.category).filter(Boolean)))];
+    if (categories.length <= 2) {
+      bar.style.display = 'none';
+      return;
+    }
+    bar.style.display = '';
     categories.forEach((cat) => {
       const btn = createEl('button', `filter-pill${cat === activeCategory ? ' active' : ''}`, cat);
       btn.type = 'button';
@@ -289,8 +294,14 @@
       });
     }
 
-    // Links
-    const links = Array.isArray(data.links) ? data.links : [];
+    // Links (only active, non-placeholder links)
+    const links = (Array.isArray(data.links) ? data.links : []).filter(
+      (item) => item && item.visible !== false && !item.placeholder && item.url
+    );
+    const validCategories = new Set(links.map((l) => l.category).filter(Boolean));
+    if (activeCategory !== 'Todos' && !validCategories.has(activeCategory)) {
+      activeCategory = 'Todos';
+    }
     renderCategoryFilters(links);
     renderLinks(links);
 
@@ -377,7 +388,7 @@
     if ($('contactNote') && contact.availabilityNote) {
       $('contactNote').textContent = contact.availabilityNote;
     }
-    const email = contact.email || 'contacto@lalolab.dev';
+    const email = contact.email || 'edy21_@outlook.com';
     if ($('contactEmailValue')) $('contactEmailValue').textContent = email;
     if ($('mailtoBtn')) $('mailtoBtn').setAttribute('href', `mailto:${email}`);
 
@@ -446,7 +457,7 @@
     const copyEmailBtn = $('copyEmailBtn');
     if (copyEmailBtn) {
       copyEmailBtn.addEventListener('click', () => {
-        const email = profileData?.contact?.email || 'contacto@lalolab.dev';
+        const email = profileData?.contact?.email || 'edy21_@outlook.com';
         copyText(email, 'Correo copiado al portapapeles');
       });
     }
