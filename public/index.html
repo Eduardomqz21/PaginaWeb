@@ -1,33 +1,30 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="dark">
+<html lang="es" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Eduardo Parra · LaloLab — Software, Redes &amp; Servidores</title>
+  <title>Eduardo Parra · LaloLab — Software, Redes y Servidores</title>
   <meta name="description" content="Hub personal de Eduardo Parra Márquez (LaloLab): desarrollo full-stack, software de escritorio y móvil, redes, servidores, seguridad, CCTV y proyectos en producción." />
-  <meta name="theme-color" content="#07080b" />
+  <meta name="theme-color" content="#F4F0E9" />
   <meta property="og:title" content="Eduardo Parra · LaloLab" />
-  <meta property="og:description" content="Desarrollo Full-Stack, Redes, Servidores, Seguridad &amp; Proyectos en Producción." />
+  <meta property="og:description" content="Desarrollo Full-Stack, Redes, Servidores, Seguridad y Proyectos en Producción." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.lalolab.dev" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
-  <!-- Ambient architectural backdrop -->
   <div class="ambient-bg" aria-hidden="true">
-    <div class="ambient-orb orb-1"></div>
-    <div class="ambient-orb orb-2"></div>
     <div class="ambient-grid"></div>
   </div>
 
-  <!-- Minimal sticky navigation -->
+  <!-- Sticky Navbar -->
   <header class="navbar" id="top">
     <div class="container nav-inner">
-      <a href="#top" class="brand-mark" aria-label="Inicio">
+      <a href="#top" class="brand-mark" aria-label="LaloLab">
         <span class="brand-monogram" id="navMonogram">EP</span>
         <span class="brand-meta">
           <span class="brand-name" id="navBrand">LaloLab</span>
@@ -36,27 +33,32 @@
       </a>
 
       <nav class="nav-links" aria-label="Navegación principal">
-        <a href="#enlaces">Enlaces</a>
-        <a href="#sobre-mi">Perfil</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#contacto">Contacto</a>
+        <a href="#enlaces" data-i18n="navLinks">Enlaces</a>
+        <a href="#sobre-mi" data-i18n="navAbout">Perfil</a>
+        <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
+        <a href="#contacto" data-i18n="navContact">Contacto</a>
       </nav>
 
       <div class="nav-actions">
-        <button type="button" class="icon-btn" id="shareTrigger" aria-label="Compartir tarjeta y QR" title="Compartir / Código QR">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Cambiar idioma / Switch language" title="Cambiar idioma / Switch language">
+          <span data-lang-opt="es" class="active">ES</span>
+          <span class="lang-sep">/</span>
+          <span data-lang-opt="en">EN</span>
+        </button>
+        <button type="button" class="icon-btn" id="shareTrigger" aria-label="Compartir tarjeta y QR" title="QR">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <rect x="3" y="3" width="7" height="7" rx="1.5"/>
             <rect x="14" y="3" width="7" height="7" rx="1.5"/>
             <rect x="3" y="14" width="7" height="7" rx="1.5"/>
             <path d="M14 14h3v3h-3zM20 14v3h-3M14 20h6v-3"/>
           </svg>
         </button>
-        <button type="button" class="icon-btn" id="themeToggle" aria-label="Cambiar tema" title="Cambiar tema">
-          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Cambiar tema" title="Tema">
+          <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="4"/>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/>
           </svg>
-          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
             <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/>
           </svg>
         </button>
@@ -65,31 +67,17 @@
   </header>
 
   <main class="container main-content">
-    <!-- Executive Hero Card -->
-    <section class="hero reveal" aria-labelledby="heroName">
-      <div class="hero-card surface spotlight-card">
+    <!-- Minimalist Pastel Hero Banner + Executive Action Strip -->
+    <section class="hero" aria-label="Presentación">
+      <div class="hero-banner-wrap">
+        <img id="heroBannerImg" src="/assets/hero-banner-es.svg" alt="Eduardo Parra Márquez — LaloLab" />
+      </div>
+
+      <div class="hero-card surface">
         <div class="hero-top">
-          <div class="identity-cluster">
-            <div class="avatar-frame" id="avatarFrame">
-              <span class="avatar-monogram" id="avatarMonogram">EP</span>
-              <span class="avatar-ring" aria-hidden="true"></span>
-            </div>
-            <div class="identity-text">
-              <div class="status-pill" id="statusPill">
-                <span class="status-dot" aria-hidden="true"></span>
-                <span id="statusLabel">Disponible para proyectos</span>
-              </div>
-              <div class="name-row">
-                <h1 id="heroName">Eduardo Parra</h1>
-                <span class="verified-badge" id="verifiedBadge" title="Perfil verificado" aria-label="Perfil verificado">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
-                    <path d="M12 2l2.39 1.73 2.95-.03.94 2.79 2.38 1.74-.92 2.8.92 2.8-2.38 1.74-.94 2.79-2.95-.03L12 20l-2.39-1.73-2.95.03-.94-2.79-2.38-1.74.92-2.8-.92-2.8 2.38-1.74.94-2.79 2.95.03L12 2z" fill="currentColor" opacity="0.18"/>
-                    <path d="M9 12.2l2 2 4.2-4.4" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
-                  </svg>
-                </span>
-              </div>
-              <p class="hero-role" id="heroRole">Desarrollador Full-Stack · Redes, Servidores &amp; Infraestructura</p>
-            </div>
+          <div class="status-pill" id="statusPill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span id="statusLabel">Disponible para proyectos y colaboraciones</span>
           </div>
 
           <div class="hero-meta-pills">
@@ -100,7 +88,7 @@
               </svg>
               <span id="heroLocation">Guadalajara, Jalisco, México</span>
             </div>
-            <div class="meta-chip mono" title="Hora local actual">
+            <div class="meta-chip mono" title="Hora local">
               <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
                 <circle cx="12" cy="12" r="10"/>
                 <polyline points="12 6 12 12 16 14"/>
@@ -116,26 +104,26 @@
 
         <div class="hero-actions">
           <a href="#contacto" class="btn btn-primary">
-            <span>Iniciar conversación</span>
+            <span data-i18n="ctaContact">Iniciar conversación</span>
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
               <path d="M5 12h14M13 5l7 7-7 7"/>
             </svg>
           </a>
-          <a href="/vcard.vcf" class="btn btn-secondary">
+          <a href="/vcard.vcf" class="btn btn-secondary vcard-link">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
               <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
               <circle cx="9" cy="7" r="4"/>
               <line x1="19" y1="8" x2="19" y2="14"/>
               <line x1="22" y1="11" x2="16" y2="11"/>
             </svg>
-            <span>Guardar contacto</span>
+            <span data-i18n="ctaSaveContact">Guardar contacto</span>
           </a>
           <button type="button" class="btn btn-ghost" id="copyPageBtn">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
               <rect x="9" y="9" width="13" height="13" rx="2"/>
               <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
             </svg>
-            <span>Copiar enlace</span>
+            <span data-i18n="ctaCopyLink">Copiar enlace</span>
           </button>
         </div>
 
@@ -143,78 +131,94 @@
       </div>
     </section>
 
+    <div class="section-divider" aria-hidden="true">
+      <img src="/assets/section-divider.svg" alt="" />
+    </div>
+
     <!-- Primary Links Hub -->
-    <section class="section reveal" id="enlaces" aria-labelledby="linksHeading">
+    <section class="section" id="enlaces" aria-labelledby="linksHeading">
       <div class="section-header">
         <div>
-          <span class="eyebrow">Directorio Oficial</span>
-          <h2 id="linksHeading">Enlaces & Canales</h2>
+          <span class="eyebrow" data-i18n="linksEyebrow">Directorio Oficial</span>
+          <h2 id="linksHeading" data-i18n="linksHeading">Enlaces y Canales</h2>
         </div>
-        <div class="filter-bar" id="categoryFilters" role="tablist" aria-label="Filtrar enlaces por categoría"></div>
+        <div class="filter-bar" id="categoryFilters" role="tablist"></div>
       </div>
       <div class="links-grid" id="linksGrid"></div>
     </section>
 
+    <div class="section-divider" aria-hidden="true">
+      <img src="/assets/section-divider.svg" alt="" />
+    </div>
+
     <!-- About & Capabilities Bento -->
-    <section class="section reveal" id="sobre-mi" aria-labelledby="aboutHeading">
+    <section class="section" id="sobre-mi" aria-labelledby="aboutHeading">
       <div class="section-header">
         <div>
-          <span class="eyebrow">Perfil Profesional</span>
-          <h2 id="aboutHeading">Sobre mí & Especialidades</h2>
+          <span class="eyebrow" data-i18n="aboutEyebrow">Perfil Profesional</span>
+          <h2 id="aboutHeading" data-i18n="aboutHeading">Sobre mí y Especialidades</h2>
         </div>
       </div>
 
       <div class="bento-grid">
-        <article class="surface spotlight-card bento-about">
-          <div class="card-kicker">Resumen ejecutivo</div>
+        <article class="surface bento-about">
+          <div class="card-kicker" data-i18n="aboutKicker">Resumen ejecutivo</div>
           <p class="about-lead" id="aboutBio"></p>
           <p class="about-body" id="aboutExtended"></p>
           <div class="capabilities-list" id="capabilitiesList"></div>
         </article>
 
         <aside class="bento-side">
-          <div class="surface spotlight-card bento-stack">
-            <div class="card-kicker">Stack & Ecosistema</div>
-            <p class="stack-caption">Tecnologías y herramientas que utilizo diariamente en producción.</p>
+          <div class="surface bento-stack">
+            <div class="card-kicker" data-i18n="stackKicker">Stack y Ecosistema</div>
+            <p class="stack-caption" data-i18n="stackCaption">Tecnologías y herramientas que utilizo diariamente en producción.</p>
             <div class="stack-tags" id="stackTags"></div>
           </div>
 
-          <div class="surface spotlight-card bento-card-preview">
-            <div class="card-kicker">Tarjeta digital</div>
-            <h3>Comparte este perfil al instante</h3>
-            <p>Escanea el código QR o descarga la tarjeta de contacto vCard para guardarme directo en tu teléfono.</p>
+          <div class="surface bento-card-preview">
+            <div class="card-kicker" data-i18n="cardKicker">Tarjeta digital</div>
+            <h3 data-i18n="cardTitle">Comparte este perfil al instante</h3>
+            <p data-i18n="cardDesc">Escanea el código QR o descarga la tarjeta de contacto vCard para guardarme directo en tu teléfono.</p>
             <div class="mini-actions">
-              <button type="button" class="btn btn-secondary btn-sm" id="openQrFromCard">Ver código QR</button>
-              <a href="/vcard.vcf" class="btn btn-ghost btn-sm">Descargar .vcf</a>
+              <button type="button" class="btn btn-secondary btn-sm" id="openQrFromCard" data-i18n="cardShowQr">Ver código QR</button>
+              <a href="/vcard.vcf" class="btn btn-ghost btn-sm vcard-link" data-i18n="cardDownloadVcf">Descargar .vcf</a>
             </div>
           </div>
         </aside>
       </div>
     </section>
 
-    <!-- Live Projects Showcase -->
-    <section class="section reveal" id="proyectos" aria-labelledby="projectsHeading">
+    <div class="section-divider" aria-hidden="true">
+      <img src="/assets/section-divider.svg" alt="" />
+    </div>
+
+    <!-- Live Projects Showcase with Custom Pastel Banners -->
+    <section class="section" id="proyectos" aria-labelledby="projectsHeading">
       <div class="section-header">
         <div>
-          <span class="eyebrow">En Producción</span>
-          <h2 id="projectsHeading">Proyectos Destacados</h2>
+          <span class="eyebrow" data-i18n="projectsEyebrow">En Producción y Repositorios</span>
+          <h2 id="projectsHeading" data-i18n="projectsHeading">Proyectos Destacados</h2>
         </div>
         <span class="section-note mono" id="projectsDomainBadge">ecosistema · www.lalolab.dev</span>
       </div>
       <div class="projects-grid" id="projectsGrid"></div>
     </section>
 
+    <div class="section-divider" aria-hidden="true">
+      <img src="/assets/section-divider.svg" alt="" />
+    </div>
+
     <!-- Direct Contact Section -->
-    <section class="section reveal" id="contacto" aria-labelledby="contactHeading">
-      <div class="contact-card surface spotlight-card">
+    <section class="section" id="contacto" aria-labelledby="contactHeading">
+      <div class="contact-card surface">
         <div class="contact-content">
-          <span class="eyebrow">Contacto Directo</span>
-          <h2 id="contactHeading">¿Tienes un proyecto o colaboración en mente?</h2>
-          <p id="contactNote">Respondo normalmente en menos de 24 horas para nuevos proyectos, consultoría técnica o colaboraciones.</p>
+          <span class="eyebrow" data-i18n="contactEyebrow">Contacto Directo</span>
+          <h2 id="contactHeading" data-i18n="contactHeading">¿Tienes un proyecto o colaboración en mente?</h2>
+          <p id="contactNote">Respondo normalmente en menos de 24 horas para proyectos de desarrollo, redes, servidores, videovigilancia o colaboraciones.</p>
         </div>
         <div class="contact-actions">
           <div class="email-box">
-            <span class="email-label">Correo directo</span>
+            <span class="email-label" data-i18n="contactEmailLabel">Correo directo</span>
             <strong class="email-value mono" id="contactEmailValue">edy21_@outlook.com</strong>
           </div>
           <div class="contact-buttons">
@@ -223,16 +227,20 @@
                 <rect x="9" y="9" width="13" height="13" rx="2"/>
                 <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/>
               </svg>
-              <span>Copiar correo</span>
+              <span data-i18n="contactCopyEmail">Copiar correo</span>
             </button>
-            <a href="mailto:edy21_@outlook.com" class="btn btn-secondary" id="mailtoBtn">Enviar correo</a>
+            <a href="mailto:edy21_@outlook.com" class="btn btn-secondary" id="mailtoBtn" data-i18n="contactSendEmail">Enviar correo</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- Refined Footer -->
+  <div class="footer-banner-wrap container">
+    <img id="footerBannerImg" src="/assets/footer-banner-es.svg" alt="LaloLab — @Eduardomqz21" />
+  </div>
+
+  <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
       <div class="footer-left">
@@ -245,7 +253,7 @@
           <span class="status-dot small" aria-hidden="true"></span>
           <span class="mono">online</span>
         </span>
-        <a href="#top" class="back-top">Volver arriba ↑</a>
+        <a href="#top" class="back-top" data-i18n="backToTop">Volver arriba ↑</a>
       </div>
     </div>
   </footer>
@@ -255,8 +263,8 @@
     <div class="modal-panel surface">
       <div class="modal-header">
         <div>
-          <span class="eyebrow">Tarjeta Digital</span>
-          <h3 id="modalTitle">Compartir perfil</h3>
+          <span class="eyebrow" data-i18n="modalEyebrow">Tarjeta Digital</span>
+          <h3 id="modalTitle" data-i18n="modalTitle">Compartir perfil</h3>
         </div>
         <button type="button" class="icon-btn" id="closeModalBtn" aria-label="Cerrar ventana">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -267,18 +275,17 @@
       </div>
       <div class="modal-body">
         <div class="qr-frame" id="qrFrame">
-          <img id="qrImage" alt="Código QR del perfil" width="210" height="210" />
+          <img id="qrImage" alt="QR" width="210" height="210" />
         </div>
         <p class="modal-url mono" id="modalUrlText">https://www.lalolab.dev</p>
         <div class="modal-actions">
-          <button type="button" class="btn btn-primary" id="modalCopyBtn">Copiar enlace</button>
-          <a href="/vcard.vcf" class="btn btn-secondary">Guardar vCard (.vcf)</a>
+          <button type="button" class="btn btn-primary" id="modalCopyBtn" data-i18n="ctaCopyLink">Copiar enlace</button>
+          <a href="/vcard.vcf" class="btn btn-secondary vcard-link" data-i18n="modalSaveVcard">Guardar vCard (.vcf)</a>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- Floating Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script src="/app.js" defer></script>

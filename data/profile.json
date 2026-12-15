@@ -1,7 +1,13 @@
 {
   "seo": {
-    "title": "Eduardo Parra · LaloLab — Software, Redes & Servidores",
-    "description": "Hub personal de Eduardo Parra Márquez (LaloLab): desarrollo full-stack, software de escritorio y móvil, redes, servidores, seguridad, CCTV y proyectos en producción."
+    "title": {
+      "es": "Eduardo Parra · LaloLab — Software, Redes y Servidores",
+      "en": "Eduardo Parra · LaloLab — Software, Networks & Servers"
+    },
+    "description": {
+      "es": "Hub personal de Eduardo Parra Márquez (LaloLab): desarrollo full-stack, software de escritorio y móvil, redes, servidores, seguridad, CCTV y proyectos en producción.",
+      "en": "Personal engineering hub of Eduardo Parra Márquez (LaloLab): full-stack web, desktop & mobile software, networking, servers, security, CCTV & live production systems."
+    }
   },
   "brand": {
     "name": "LaloLab",
@@ -9,49 +15,88 @@
     "monogram": "EP",
     "domain": "www.lalolab.dev",
     "url": "https://www.lalolab.dev",
-    "tagline": "Software Full-Stack · Redes, Servidores & Seguridad"
+    "tagline": {
+      "es": "Software Full-Stack · Redes, Servidores y Seguridad",
+      "en": "Full-Stack Software · Networks, Servers & Security"
+    }
   },
   "identity": {
     "fullName": "Eduardo Parra Márquez",
     "displayName": "Eduardo Parra",
     "handle": "@Eduardomqz21",
-    "role": "Desarrollador Full-Stack · Redes, Servidores & Infraestructura",
-    "headline": "Construyo plataformas web, software de escritorio y móvil, e infraestructura de redes, servidores y seguridad en producción.",
-    "bio": "Estudiante de Ingeniería en Sistemas Computacionales en Guadalajara, México. Desarrollo software de principio a fin (web full-stack, .NET desktop y Android/Kotlin) y trabajo en instalación, configuración, monitoreo y seguridad de redes, servidores Linux y videovigilancia IP.",
-    "extendedBio": "Desde plataformas geoespaciales comunitarias y puntos de venta en producción hasta paneles táctiles USB, servidores auto-hospedados con Cloudflare Zero Trust y sistemas de cámaras CCTV, me enfoco en soluciones confiables, seguras y bien diseñadas.",
+    "role": {
+      "es": "Desarrollador Full-Stack · Redes, Servidores e Infraestructura",
+      "en": "Full-Stack Developer · Networks, Servers & Infrastructure"
+    },
+    "headline": {
+      "es": "Construyo plataformas web, software de escritorio y móvil, e infraestructura de redes, servidores y seguridad en producción.",
+      "en": "I build web platforms, desktop and mobile software, and reliable network, server, and security infrastructure in production."
+    },
+    "bio": {
+      "es": "Estudiante de Ingeniería en Sistemas Computacionales en Guadalajara, México. Desarrollo software de principio a fin (web full-stack, .NET desktop y Android/Kotlin) y trabajo en instalación, configuración, monitoreo y seguridad de redes, servidores Linux y videovigilancia IP.",
+      "en": "Computer Systems Engineering student in Guadalajara, Mexico. I build end-to-end software across full-stack web, .NET desktop, and Android (Kotlin), alongside hands-on work in network installation, configuration, monitoring, security, Linux servers, and IP surveillance."
+    },
+    "extendedBio": {
+      "es": "Desde plataformas geoespaciales comunitarias y puntos de venta en producción hasta paneles táctiles USB, servidores auto-hospedados con Cloudflare Zero Trust y sistemas de cámaras CCTV, me enfoco en soluciones confiables, seguras y bien diseñadas.",
+      "en": "From live geospatial community platforms and retail POS systems to USB touch control decks, self-hosted Linux servers behind Cloudflare Zero Trust, and CCTV camera deployments, I focus on dependable, secure, and well-crafted systems."
+    },
     "avatarUrl": "",
     "verified": true,
     "status": {
-      "label": "Disponible para proyectos y colaboraciones",
+      "label": {
+        "es": "Disponible para proyectos y colaboraciones",
+        "en": "Open to projects & collaborations"
+      },
       "active": true
     },
-    "location": "Guadalajara, Jalisco, México",
+    "location": {
+      "es": "Guadalajara, Jalisco, México",
+      "en": "Guadalajara, Jalisco, Mexico"
+    },
     "timezone": "America/Mexico_City"
   },
   "highlights": [
     {
       "value": "Full-Stack",
-      "label": "Web, .NET Desktop & Android"
+      "label": {
+        "es": "Web, .NET Desktop y Android",
+        "en": "Web, .NET Desktop & Android"
+      }
     },
     {
-      "value": "Redes & Infra",
-      "label": "Servidores, Seguridad & CCTV"
+      "value": {
+        "es": "Redes e Infra",
+        "en": "Networks & Infra"
+      },
+      "label": {
+        "es": "Servidores, Seguridad y CCTV",
+        "en": "Servers, Security & CCTV"
+      }
     },
     {
       "value": "End-to-End",
-      "label": "Del código a producción"
+      "label": {
+        "es": "Del código a producción",
+        "en": "From code to production"
+      }
     }
   ],
   "links": [
     {
       "id": "github",
       "title": "GitHub",
-      "subtitle": "Código fuente, repositorios y arquitectura",
+      "subtitle": {
+        "es": "Código fuente, repositorios y arquitectura",
+        "en": "Source code, repositories & architecture"
+      },
       "handle": "github.com/Eduardomqz21",
       "url": "https://github.com/Eduardomqz21",
-      "category": "Desarrollo",
+      "category": {
+        "es": "Desarrollo",
+        "en": "Development"
+      },
       "icon": "github",
-      "accent": "#e2e8f0",
+      "swatch": "sage",
       "featured": true,
       "visible": true,
       "placeholder": false
@@ -59,38 +104,62 @@
     {
       "id": "minidesk",
       "title": "MiniDesk",
-      "subtitle": "Panel táctil USB para Windows (.NET 10 + Android)",
+      "subtitle": {
+        "es": "Panel táctil USB para Windows (.NET 10 + Android)",
+        "en": "USB touch deck for Windows (.NET 10 + Android)"
+      },
       "handle": "github.com/Eduardomqz21/MiniDesk",
       "url": "https://github.com/Eduardomqz21/MiniDesk",
-      "category": "Desarrollo",
+      "category": {
+        "es": "Desarrollo",
+        "en": "Development"
+      },
       "icon": "web",
-      "accent": "#818cf8",
+      "swatch": "periwinkle",
       "featured": true,
       "visible": true,
       "placeholder": false
     },
     {
       "id": "petmap",
-      "title": "PetMap en Vivo",
-      "subtitle": "Plataforma de rescate y mapas geoespaciales",
+      "title": {
+        "es": "PetMap en Vivo",
+        "en": "PetMap Live"
+      },
+      "subtitle": {
+        "es": "Plataforma de rescate y mapas geoespaciales",
+        "en": "Geospatial pet rescue & memorial platform"
+      },
       "handle": "petmap.lalolab.dev",
       "url": "https://petmap.lalolab.dev",
-      "category": "Proyectos",
+      "category": {
+        "es": "Proyectos",
+        "en": "Projects"
+      },
       "icon": "web",
-      "accent": "#34d399",
+      "swatch": "sky",
       "featured": true,
       "visible": true,
       "placeholder": false
     },
     {
       "id": "email",
-      "title": "Correo Electrónico",
-      "subtitle": "Propuestas, soporte técnico y colaboraciones",
+      "title": {
+        "es": "Correo Electrónico",
+        "en": "Direct Email"
+      },
+      "subtitle": {
+        "es": "Propuestas, soporte técnico y colaboraciones",
+        "en": "Project inquiries, tech support & collaborations"
+      },
       "handle": "edy21_@outlook.com",
       "url": "mailto:edy21_@outlook.com",
-      "category": "Contacto",
+      "category": {
+        "es": "Contacto",
+        "en": "Contact"
+      },
       "icon": "mail",
-      "accent": "#a78bfa",
+      "swatch": "apricot",
       "featured": true,
       "copyValue": "edy21_@outlook.com",
       "visible": true,
@@ -99,12 +168,18 @@
     {
       "id": "linkedin",
       "title": "LinkedIn",
-      "subtitle": "Trayectoria profesional y colaboraciones",
+      "subtitle": {
+        "es": "Trayectoria profesional y colaboraciones",
+        "en": "Professional background & connections"
+      },
       "handle": "Próximamente",
       "url": "https://www.linkedin.com",
-      "category": "Profesional",
+      "category": {
+        "es": "Profesional",
+        "en": "Professional"
+      },
       "icon": "linkedin",
-      "accent": "#38bdf8",
+      "swatch": "sky",
       "featured": false,
       "visible": false,
       "placeholder": true
@@ -112,12 +187,18 @@
     {
       "id": "instagram",
       "title": "Instagram",
-      "subtitle": "Día a día, proyectos y detrás de cámaras",
+      "subtitle": {
+        "es": "Día a día y proyectos",
+        "en": "Day-to-day & projects"
+      },
       "handle": "@tu_instagram",
       "url": "https://instagram.com",
-      "category": "Redes",
+      "category": {
+        "es": "Redes",
+        "en": "Social"
+      },
       "icon": "instagram",
-      "accent": "#f472b6",
+      "swatch": "apricot",
       "featured": false,
       "visible": false,
       "placeholder": true
@@ -125,25 +206,37 @@
     {
       "id": "x",
       "title": "X / Twitter",
-      "subtitle": "Tecnología, ingeniería y actualizaciones",
+      "subtitle": {
+        "es": "Tecnología e ingeniería",
+        "en": "Tech & engineering"
+      },
       "handle": "@tu_usuario",
       "url": "https://x.com",
-      "category": "Redes",
+      "category": {
+        "es": "Redes",
+        "en": "Social"
+      },
       "icon": "x",
-      "accent": "#cbd5e1",
+      "swatch": "sand",
       "featured": false,
       "visible": false,
       "placeholder": true
     },
     {
       "id": "whatsapp",
-      "title": "WhatsApp Directo",
-      "subtitle": "Cotizaciones, soporte y contacto rápido",
+      "title": "WhatsApp",
+      "subtitle": {
+        "es": "Contacto rápido",
+        "en": "Quick message"
+      },
       "handle": "Enviar mensaje",
       "url": "https://wa.me/",
-      "category": "Contacto",
+      "category": {
+        "es": "Contacto",
+        "en": "Contact"
+      },
       "icon": "whatsapp",
-      "accent": "#34d399",
+      "swatch": "sage",
       "featured": false,
       "visible": false,
       "placeholder": true
@@ -151,20 +244,48 @@
   ],
   "capabilities": [
     {
-      "title": "Desarrollo Web Full-Stack & APIs",
-      "description": "Plataformas y APIs REST modulares en Node.js, Express, EJS y Java con bases de datos PostgreSQL/PostGIS, MySQL y SQL Server."
+      "swatch": "sage",
+      "title": {
+        "es": "Desarrollo Web Full-Stack y APIs",
+        "en": "Full-Stack Web & REST APIs"
+      },
+      "description": {
+        "es": "Plataformas y APIs REST modulares en Node.js, Express, EJS y Java con PostgreSQL/PostGIS, MySQL y SQL Server.",
+        "en": "Modular web platforms and REST APIs in Node.js, Express, EJS, and Java backed by PostgreSQL/PostGIS, MySQL, and SQL Server."
+      }
     },
     {
-      "title": "Software de Escritorio & Móvil",
-      "description": "Aplicaciones Windows en C# / .NET 10 y clientes Android en Kotlin con comunicación USB/ADB de baja latencia."
+      "swatch": "periwinkle",
+      "title": {
+        "es": "Software de Escritorio y Móvil",
+        "en": "Desktop & Mobile Software"
+      },
+      "description": {
+        "es": "Aplicaciones Windows en C# / .NET 10 y clientes Android en Kotlin con comunicación USB/ADB de baja latencia.",
+        "en": "Windows desktop agents in C# / .NET 10 and Kotlin Android clients communicating over low-latency USB/ADB tunnels."
+      }
     },
     {
-      "title": "Redes, Servidores & Seguridad",
-      "description": "Instalación, configuración, monitoreo y seguridad de redes; servidores Linux (Ubuntu LTS, PM2, Docker) y túneles Cloudflare Zero Trust."
+      "swatch": "sky",
+      "title": {
+        "es": "Redes, Servidores y Seguridad",
+        "en": "Networks, Servers & Security"
+      },
+      "description": {
+        "es": "Instalación, configuración, monitoreo y seguridad de redes; servidores Linux (Ubuntu LTS, PM2, Docker) y Cloudflare Zero Trust.",
+        "en": "Network installation, configuration, monitoring, and security; self-hosted Linux servers (Ubuntu LTS, PM2, Docker) and Cloudflare Zero Trust."
+      }
     },
     {
-      "title": "Videovigilancia IP & Soluciones a Medida",
-      "description": "Implementación de cámaras IP / CCTV, puntos de venta, catálogos web, paneles administrativos y automatización para negocios."
+      "swatch": "apricot",
+      "title": {
+        "es": "Videovigilancia IP y Soluciones",
+        "en": "IP Surveillance & Custom Systems"
+      },
+      "description": {
+        "es": "Implementación de cámaras IP / CCTV, puntos de venta, catálogos web, paneles administrativos y automatización para negocios.",
+        "en": "IP camera / CCTV deployments, retail POS platforms, online catalogs, admin dashboards, and business workflow automation."
+      }
     }
   ],
   "stack": [
@@ -176,71 +297,149 @@
     "HTML5 & CSS3",
     "PostgreSQL + PostGIS",
     "MySQL / SQL Server",
-    "Redes & Monitoreo",
-    "Seguridad & Firewall",
+    {
+      "es": "Redes y Monitoreo",
+      "en": "Networks & Monitoring"
+    },
+    {
+      "es": "Seguridad y Firewall",
+      "en": "Security & Firewall"
+    },
     "Linux Server & PM2",
     "Docker",
     "Cloudflare Zero Trust",
-    "Cámaras IP / CCTV"
+    {
+      "es": "Cámaras IP / CCTV",
+      "en": "IP Cameras / CCTV"
+    }
   ],
   "projects": [
     {
       "name": "MiniDesk",
-      "tagline": "Panel táctil USB para escritorio Windows",
-      "description": "Convierte cualquier teléfono o tablet Android en un panel táctil de baja latencia con control de Spotify, audio, notificaciones y telemetría.",
+      "banner": "/assets/banners/minidesk.svg",
+      "swatch": "periwinkle",
+      "tagline": {
+        "es": "Panel táctil USB para escritorio Windows",
+        "en": "USB touch control deck for Windows"
+      },
+      "description": {
+        "es": "Convierte cualquier teléfono o tablet Android en un panel táctil de baja latencia con control de Spotify, audio, notificaciones y telemetría.",
+        "en": "Turns any Android phone or tablet into a low-latency USB touch deck with Spotify controls, audio mixing, unified notifications & telemetry."
+      },
       "url": "https://github.com/Eduardomqz21/MiniDesk",
       "domain": "github.com/Eduardomqz21/MiniDesk",
-      "status": "Open Source",
+      "status": {
+        "es": "Open Source",
+        "en": "Open Source"
+      },
       "tags": ["C# / .NET 10", "Kotlin", "USB / ADB"],
       "visible": true
     },
     {
       "name": "PetMap",
-      "tagline": "Red y mapa geoespacial comunitario de mascotas",
-      "description": "Plataforma en producción para rescate, identificación con credenciales QR y memorial digital con PostGIS, Leaflet y cifrado AES-256.",
+      "banner": "/assets/banners/petmap.svg",
+      "swatch": "sage",
+      "tagline": {
+        "es": "Red y mapa geoespacial comunitario de mascotas",
+        "en": "Geospatial pet rescue & memorial platform"
+      },
+      "description": {
+        "es": "Plataforma en producción para rescate, identificación con credenciales QR y memorial digital con PostGIS, Leaflet y cifrado AES-256.",
+        "en": "Production platform for pet rescue, printable QR/barcode credentials, and interactive memorials using PostGIS, Leaflet & AES-256."
+      },
       "url": "https://petmap.lalolab.dev",
       "domain": "petmap.lalolab.dev",
-      "status": "En producción",
+      "status": {
+        "es": "En producción",
+        "en": "Live in Prod"
+      },
       "tags": ["PostGIS", "Leaflet", "AES-256"],
       "visible": true
     },
     {
       "name": "Novedades Ameyalli",
-      "tagline": "Catálogo web, apartados y Punto de Venta",
-      "description": "Plataforma integral de comercio minorista con inventario en tiempo real, panel administrativo, SheetJS y cumplimiento LFPDPPP / ARCO.",
+      "banner": "/assets/banners/puntoventa.svg",
+      "swatch": "apricot",
+      "tagline": {
+        "es": "Catálogo web, apartados y Punto de Venta",
+        "en": "Online catalog, reservations & retail POS"
+      },
+      "description": {
+        "es": "Plataforma integral de comercio minorista con inventario en tiempo real, panel administrativo, SheetJS y cumplimiento LFPDPPP / ARCO.",
+        "en": "Full-stack retail platform with real-time inventory, admin dashboard, SheetJS persistence, DOCX generation & LFPDPPP / ARCO compliance."
+      },
       "url": "https://novedadesameyalli.lalolab.dev",
       "domain": "novedadesameyalli.lalolab.dev",
-      "status": "En producción",
+      "status": {
+        "es": "En producción",
+        "en": "Live in Prod"
+      },
       "tags": ["Express 5", "POS", "SheetJS"],
       "visible": true
     },
     {
       "name": "Tauro Web",
-      "tagline": "Portal administrativo de consulta y pagos",
-      "description": "Sistema web y API REST para gestión de contribuyentes, adeudos, pagos e historial de auditoría sobre SQL Server (T-SQL) y JWT.",
+      "banner": "/assets/banners/tauro.svg",
+      "swatch": "sky",
+      "tagline": {
+        "es": "Portal administrativo de consulta y pagos",
+        "en": "Administrative taxpayer & payments portal"
+      },
+      "description": {
+        "es": "Sistema web y API REST para gestión de contribuyentes, adeudos, pagos e historial de auditoría sobre SQL Server (T-SQL) y JWT.",
+        "en": "Web portal and REST API for taxpayer lookup, debt tracking, payment registration & audit logs backed by SQL Server (T-SQL) and JWT."
+      },
       "url": "https://github.com/Eduardomqz21/Tauro_Web",
       "domain": "github.com/Eduardomqz21/Tauro_Web",
-      "status": "Repositorio",
+      "status": {
+        "es": "Repositorio",
+        "en": "Repository"
+      },
       "tags": ["Node.js", "SQL Server", "JWT"],
       "visible": true
     },
     {
-      "name": "Tecnologías Web",
-      "tagline": "Guía práctica progresiva Full-Stack",
-      "description": "Repositorio didáctico paso a paso desde HTML5, CSS3 y Bootstrap 5 hasta servidores Node.js conectados a MySQL 8.",
+      "name": {
+        "es": "Tecnologías Web",
+        "en": "Web Technologies"
+      },
+      "banner": "/assets/banners/tecnologias.svg",
+      "swatch": "butter",
+      "tagline": {
+        "es": "Guía práctica progresiva Full-Stack",
+        "en": "Hands-on progressive Full-Stack guide"
+      },
+      "description": {
+        "es": "Repositorio didáctico paso a paso desde HTML5, CSS3 y Bootstrap 5 hasta servidores Node.js conectados a MySQL 8.",
+        "en": "Step-by-step educational repository walking from HTML5, CSS3 & Bootstrap 5 to Node.js backend integration with MySQL 8."
+      },
       "url": "https://github.com/Eduardomqz21/Tecnologias",
       "domain": "github.com/Eduardomqz21/Tecnologias",
-      "status": "Guía Open Source",
+      "status": {
+        "es": "Guía Open Source",
+        "en": "Open Source Guide"
+      },
       "tags": ["HTML5 / CSS3", "Bootstrap", "MySQL"],
       "visible": true
     },
     {
       "name": "EntreCortes",
-      "tagline": "Hosting y despliegue LaloLab · App por @J-andonaegui",
-      "description": "Aplicación web de catering y API REST desarrollada por @J-andonaegui, desplegada y operada en infraestructura de servidor LaloLab.",
+      "banner": "/assets/banners/entrecortes.svg",
+      "swatch": "sand",
+      "tagline": {
+        "es": "Hosting y despliegue LaloLab · App por @J-andonaegui",
+        "en": "LaloLab hosting & deploy · App by @J-andonaegui"
+      },
+      "description": {
+        "es": "Aplicación web de catering y API REST desarrollada por @J-andonaegui, desplegada y operada en infraestructura de servidor LaloLab.",
+        "en": "Catering web application and REST API built by @J-andonaegui, deployed and operated on LaloLab server infrastructure."
+      },
       "url": "https://entrecortes.lalolab.dev",
       "domain": "entrecortes.lalolab.dev",
-      "status": "Hosting LaloLab",
+      "status": {
+        "es": "Hosting LaloLab",
+        "en": "LaloLab Hosting"
+      },
       "tags": ["Hosting", "Cloudflare", "@J-andonaegui"],
       "visible": true
     }
@@ -248,6 +447,9 @@
   "contact": {
     "email": "edy21_@outlook.com",
     "phone": "",
-    "availabilityNote": "Respondo normalmente en menos de 24 horas para proyectos de desarrollo, redes, servidores, videovigilancia o colaboraciones."
+    "availabilityNote": {
+      "es": "Respondo normalmente en menos de 24 horas para proyectos de desarrollo, redes, servidores, videovigilancia o colaboraciones.",
+      "en": "Typically replying within 24 hours for software development, networking, server setup, IP surveillance, or collaborations."
+    }
   }
 }

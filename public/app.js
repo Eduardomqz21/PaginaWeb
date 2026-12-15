@@ -2,25 +2,120 @@
   'use strict';
 
   const ICONS = {
-    github: `<svg width="21" height="21" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>`,
+    github: `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.27-.01-1.18-.02-2.14-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.02 11.02 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.07.78 2.15 0 1.55-.01 2.8-.01 3.18 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>`,
     linkedin: `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>`,
     instagram: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="2.5" width="19" height="19" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>`,
     x: `<svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>`,
     whatsapp: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.5 7.5L3 20.5l1.6-5.2A8.5 8.5 0 1 1 21 11.5Z"/><path d="M9.5 9.2c.2-.4.5-.5.8-.3l1.1.8c.2.2.3.5.1.8l-.5.7c.6 1 1.4 1.8 2.4 2.4l.7-.5c.3-.2.6-.1.8.1l.8 1.1c.2.3.1.6-.3.8-.8.5-1.9.5-3-.1-1.9-1-3.5-2.6-4.5-4.5-.6-1.1-.6-2.2-.1-3Z"/></svg>`,
     mail: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2.5"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>`,
-    youtube: `<svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>`,
-    tiktok: `<svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64c.298-.002.595.042.88.13V9.4a6.33 6.33 0 0 0-1-.05A6.34 6.34 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>`,
-    telegram: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg>`,
-    web: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`,
-    cv: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>`
+    web: `<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`
+  };
+
+  const UI_STRINGS = {
+    es: {
+      navLinks: 'Enlaces',
+      navAbout: 'Perfil',
+      navProjects: 'Proyectos',
+      navContact: 'Contacto',
+      ctaContact: 'Iniciar conversación',
+      ctaSaveContact: 'Guardar contacto',
+      ctaCopyLink: 'Copiar enlace',
+      linksEyebrow: 'Directorio Oficial',
+      linksHeading: 'Enlaces y Canales',
+      allFilter: 'Todos',
+      aboutEyebrow: 'Perfil Profesional',
+      aboutHeading: 'Sobre mí y Especialidades',
+      aboutKicker: 'Resumen ejecutivo',
+      stackKicker: 'Stack y Ecosistema',
+      stackCaption: 'Tecnologías y herramientas que utilizo diariamente en producción.',
+      cardKicker: 'Tarjeta digital',
+      cardTitle: 'Comparte este perfil al instante',
+      cardDesc: 'Escanea el código QR o descarga la tarjeta de contacto vCard para guardarme directo en tu teléfono.',
+      cardShowQr: 'Ver código QR',
+      cardDownloadVcf: 'Descargar .vcf',
+      projectsEyebrow: 'En Producción y Repositorios',
+      projectsHeading: 'Proyectos Destacados',
+      ecosystemPrefix: 'ecosistema',
+      contactEyebrow: 'Contacto Directo',
+      contactHeading: '¿Tienes un proyecto o colaboración en mente?',
+      contactEmailLabel: 'Correo directo',
+      contactCopyEmail: 'Copiar correo',
+      contactSendEmail: 'Enviar correo',
+      backToTop: 'Volver arriba ↑',
+      modalEyebrow: 'Tarjeta Digital',
+      modalTitle: 'Compartir perfil',
+      modalSaveVcard: 'Guardar vCard (.vcf)',
+      toastCopied: 'Copiado al portapapeles',
+      toastCopyError: 'No se pudo copiar automáticamente',
+      toastProfileError: 'Error al cargar los datos del perfil',
+      toastProfileLinkCopied: 'Enlace del perfil copiado',
+      toastEmailCopied: 'Correo copiado al portapapeles',
+      toastItemCopiedSuffix: 'copiado',
+      copyLabel: 'Copiar'
+    },
+    en: {
+      navLinks: 'Links',
+      navAbout: 'About',
+      navProjects: 'Projects',
+      navContact: 'Contact',
+      ctaContact: 'Start a conversation',
+      ctaSaveContact: 'Save contact',
+      ctaCopyLink: 'Copy link',
+      linksEyebrow: 'Official Directory',
+      linksHeading: 'Links & Channels',
+      allFilter: 'All',
+      aboutEyebrow: 'Professional Profile',
+      aboutHeading: 'About Me & Capabilities',
+      aboutKicker: 'Executive summary',
+      stackKicker: 'Tech Stack & Infrastructure',
+      stackCaption: 'Technologies and infrastructure tools I use daily in production.',
+      cardKicker: 'Digital card',
+      cardTitle: 'Share this profile instantly',
+      cardDesc: 'Scan the QR code or download the vCard file to save my contact details directly to your phone.',
+      cardShowQr: 'View QR code',
+      cardDownloadVcf: 'Download .vcf',
+      projectsEyebrow: 'Live & Open Source',
+      projectsHeading: 'Featured Projects',
+      ecosystemPrefix: 'ecosystem',
+      contactEyebrow: 'Direct Contact',
+      contactHeading: 'Have a project or collaboration in mind?',
+      contactEmailLabel: 'Direct email',
+      contactCopyEmail: 'Copy email',
+      contactSendEmail: 'Send email',
+      backToTop: 'Back to top ↑',
+      modalEyebrow: 'Digital Card',
+      modalTitle: 'Share profile',
+      modalSaveVcard: 'Save vCard (.vcf)',
+      toastCopied: 'Copied to clipboard',
+      toastCopyError: 'Could not copy automatically',
+      toastProfileError: 'Failed to load profile data',
+      toastProfileLinkCopied: 'Profile link copied',
+      toastEmailCopied: 'Email copied to clipboard',
+      toastItemCopiedSuffix: 'copied',
+      copyLabel: 'Copy'
+    }
   };
 
   let profileData = null;
-  let activeCategory = 'Todos';
+  let currentLang = 'es';
+  let activeCategory = 'ALL';
   let clockTimer = null;
   let toastTimer = null;
 
   const $ = (id) => document.getElementById(id);
+
+  function t(val, lang = currentLang) {
+    if (val === null || val === undefined) return '';
+    if (typeof val === 'string') return val;
+    if (typeof val === 'object') {
+      return val[lang] || val.es || val.en || '';
+    }
+    return String(val);
+  }
+
+  function ui(key) {
+    return (UI_STRINGS[currentLang] && UI_STRINGS[currentLang][key]) || UI_STRINGS.es[key] || key;
+  }
 
   function showToast(message) {
     const toast = $('toast');
@@ -45,26 +140,9 @@
         document.execCommand('copy');
         document.body.removeChild(input);
       }
-      showToast(successMsg || 'Copiado al portapapeles');
+      showToast(successMsg || ui('toastCopied'));
     } catch {
-      showToast('No se pudo copiar automáticamente');
-    }
-  }
-
-  function initTheme() {
-    const saved = localStorage.getItem('lalolab_theme');
-    const prefersLight = window.matchMedia && window.matchMedia('(prefers-color-scheme: light)').matches;
-    const initial = saved || (prefersLight ? 'light' : 'dark');
-    applyTheme(initial);
-
-    const btn = $('themeToggle');
-    if (btn) {
-      btn.addEventListener('click', () => {
-        const current = document.documentElement.getAttribute('data-theme') || 'dark';
-        const next = current === 'dark' ? 'light' : 'dark';
-        applyTheme(next);
-        localStorage.setItem('lalolab_theme', next);
-      });
+      showToast(ui('toastCopyError'));
     }
   }
 
@@ -72,40 +150,89 @@
     document.documentElement.setAttribute('data-theme', theme);
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) {
-      meta.setAttribute('content', theme === 'light' ? '#f6f7f9' : '#07080b');
+      meta.setAttribute('content', theme === 'light' ? '#F4F0E9' : '#141619');
     }
   }
 
-  function bindSpotlightEffects() {
-    document.querySelectorAll('.spotlight-card, .link-card, .project-card').forEach((card) => {
-      if (card.dataset.spotlightBound) return;
-      card.dataset.spotlightBound = '1';
-      card.addEventListener('pointermove', (e) => {
-        const rect = card.getBoundingClientRect();
-        card.style.setProperty('--mouse-x', `${e.clientX - rect.left}px`);
-        card.style.setProperty('--mouse-y', `${e.clientY - rect.top}px`);
+  function initTheme() {
+    const params = new URLSearchParams(window.location.search);
+    const queryTheme = params.get('theme');
+    const saved = localStorage.getItem('lalolab_theme');
+    const initial =
+      queryTheme === 'dark' || queryTheme === 'light'
+        ? queryTheme
+        : saved === 'dark' || saved === 'light'
+          ? saved
+          : 'light';
+    applyTheme(initial);
+
+    const btn = $('themeToggle');
+    if (btn) {
+      btn.addEventListener('click', () => {
+        const current = document.documentElement.getAttribute('data-theme') || 'light';
+        const next = current === 'dark' ? 'light' : 'dark';
+        applyTheme(next);
+        localStorage.setItem('lalolab_theme', next);
       });
+    }
+  }
+
+  function resolveInitialLang(serverLocale) {
+    const params = new URLSearchParams(window.location.search);
+    const qLang = params.get('lang');
+    if (qLang === 'es' || qLang === 'en') {
+      return qLang;
+    }
+    const saved = localStorage.getItem('lalolab_lang');
+    if (saved === 'es' || saved === 'en') {
+      return saved;
+    }
+    if (serverLocale && (serverLocale.lang === 'es' || serverLocale.lang === 'en')) {
+      return serverLocale.lang;
+    }
+    const navLang = String(navigator.language || '').toLowerCase();
+    if (navLang.startsWith('es')) return 'es';
+    if (navLang) return 'en';
+    return 'es';
+  }
+
+  function applyStaticTranslations(lang) {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-i18n]').forEach((el) => {
+      const key = el.getAttribute('data-i18n');
+      if (key && UI_STRINGS[lang] && UI_STRINGS[lang][key]) {
+        el.textContent = UI_STRINGS[lang][key];
+      }
+    });
+
+    document.querySelectorAll('[data-lang-opt]').forEach((opt) => {
+      opt.classList.toggle('active', opt.getAttribute('data-lang-opt') === lang);
+    });
+
+    const heroBanner = $('heroBannerImg');
+    if (heroBanner) {
+      heroBanner.src = `/assets/hero-banner-${lang}.svg`;
+    }
+    const footerBanner = $('footerBannerImg');
+    if (footerBanner) {
+      footerBanner.src = `/assets/footer-banner-${lang}.svg`;
+    }
+
+    document.querySelectorAll('.vcard-link').forEach((a) => {
+      a.setAttribute('href', `/vcard.vcf?lang=${lang}`);
     });
   }
 
-  function initRevealObserver() {
-    const elements = document.querySelectorAll('.reveal');
-    if (!('IntersectionObserver' in window)) {
-      elements.forEach((el) => el.classList.add('in-view'));
-      return;
+  function setLanguage(lang, persist = false) {
+    currentLang = lang === 'en' ? 'en' : 'es';
+    if (persist) {
+      localStorage.setItem('lalolab_lang', currentLang);
     }
-    const observer = new IntersectionObserver(
-      (entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add('in-view');
-            observer.unobserve(entry.target);
-          }
-        });
-      },
-      { threshold: 0.08 }
-    );
-    elements.forEach((el) => observer.observe(el));
+    activeCategory = 'ALL';
+    applyStaticTranslations(currentLang);
+    if (profileData) {
+      renderProfile(profileData);
+    }
   }
 
   function startClock(timezone) {
@@ -116,7 +243,7 @@
 
     const update = () => {
       try {
-        const formatted = new Intl.DateTimeFormat('es-MX', {
+        const formatted = new Intl.DateTimeFormat(currentLang === 'en' ? 'en-US' : 'es-MX', {
           timeZone: tz,
           hour: '2-digit',
           minute: '2-digit',
@@ -144,70 +271,65 @@
     if (!grid) return;
     grid.innerHTML = '';
 
-    const filtered = activeCategory === 'Todos'
-      ? links
-      : links.filter((item) => item.category === activeCategory);
+    const filtered =
+      activeCategory === 'ALL'
+        ? links
+        : links.filter((item) => t(item.category) === activeCategory);
 
     filtered.forEach((item) => {
+      const itemTitle = t(item.title);
+      const itemSub = t(item.subtitle);
+      const itemCat = t(item.category);
+
       const card = document.createElement('a');
-      card.className = 'link-card spotlight-card';
+      card.className = 'link-card';
       card.href = item.url || '#';
-      const isExternal = /^https?:\/\//i.test(item.url || '');
-      if (isExternal) {
+      if (/^https?:\/\//i.test(item.url || '')) {
         card.target = '_blank';
         card.rel = 'noopener noreferrer';
-      }
-      if (item.accent) {
-        card.style.setProperty('--link-accent', item.accent);
       }
 
       const left = createEl('div', 'link-card-left');
       const iconWrap = createEl('div', 'link-icon-wrap');
+      if (item.swatch) iconWrap.setAttribute('data-swatch', item.swatch);
       iconWrap.innerHTML = ICONS[item.icon] || ICONS.web;
 
       const info = createEl('div', 'link-info');
       const titleRow = createEl('div', 'link-title-row');
-      titleRow.appendChild(createEl('span', 'link-title', item.title));
-      if (item.category) {
-        titleRow.appendChild(createEl('span', 'link-category', item.category));
+      titleRow.appendChild(createEl('span', 'link-title', itemTitle));
+      if (itemCat) {
+        titleRow.appendChild(createEl('span', 'link-category', itemCat));
       }
       info.appendChild(titleRow);
-      if (item.subtitle) {
-        info.appendChild(createEl('span', 'link-subtitle', item.subtitle));
-      }
-      if (item.handle) {
-        info.appendChild(createEl('span', 'link-handle', item.handle));
-      }
+      if (itemSub) info.appendChild(createEl('span', 'link-subtitle', itemSub));
+      if (item.handle) info.appendChild(createEl('span', 'link-handle', item.handle));
 
       left.appendChild(iconWrap);
       left.appendChild(info);
 
       const right = createEl('div', 'link-card-right');
-
       if (item.copyValue) {
         const copyBtn = createEl('button', 'copy-mini-btn');
         copyBtn.type = 'button';
-        copyBtn.title = `Copiar ${item.copyValue}`;
-        copyBtn.setAttribute('aria-label', `Copiar ${item.title}`);
+        copyBtn.title = `${ui('copyLabel')} ${item.copyValue}`;
+        copyBtn.setAttribute('aria-label', `${ui('copyLabel')} ${itemTitle}`);
         copyBtn.innerHTML = `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>`;
         copyBtn.addEventListener('click', (e) => {
           e.preventDefault();
           e.stopPropagation();
-          copyText(item.copyValue, `${item.title} copiado`);
+          copyText(item.copyValue, `${itemTitle} ${ui('toastItemCopiedSuffix')}`);
         });
         right.appendChild(copyBtn);
       }
 
       const arrow = createEl('span', 'link-arrow');
-      arrow.innerHTML = `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>`;
+      arrow.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>`;
       right.appendChild(arrow);
 
       card.appendChild(left);
       card.appendChild(right);
       grid.appendChild(card);
     });
-
-    bindSpotlightEffects();
   }
 
   function renderCategoryFilters(links) {
@@ -215,19 +337,22 @@
     if (!bar) return;
     bar.innerHTML = '';
 
-    const categories = ['Todos', ...Array.from(new Set(links.map((l) => l.category).filter(Boolean)))];
-    if (categories.length <= 2) {
+    const uniqueCats = Array.from(new Set(links.map((l) => t(l.category)).filter(Boolean)));
+    if (uniqueCats.length <= 1) {
       bar.style.display = 'none';
       return;
     }
     bar.style.display = '';
-    categories.forEach((cat) => {
-      const btn = createEl('button', `filter-pill${cat === activeCategory ? ' active' : ''}`, cat);
+
+    const entries = [{ key: 'ALL', label: ui('allFilter') }, ...uniqueCats.map((c) => ({ key: c, label: c }))];
+    entries.forEach((entry) => {
+      const isSelected = activeCategory === entry.key;
+      const btn = createEl('button', `filter-pill${isSelected ? ' active' : ''}`, entry.label);
       btn.type = 'button';
       btn.role = 'tab';
-      btn.setAttribute('aria-selected', String(cat === activeCategory));
+      btn.setAttribute('aria-selected', String(isSelected));
       btn.addEventListener('click', () => {
-        activeCategory = cat;
+        activeCategory = entry.key;
         renderCategoryFilters(links);
         renderLinks(links);
       });
@@ -241,45 +366,23 @@
     const id = data.identity || {};
     const contact = data.contact || {};
 
-    if (data.seo?.title) document.title = data.seo.title;
+    if (data.seo?.title) document.title = t(data.seo.title);
     const metaDesc = document.querySelector('meta[name="description"]');
-    if (metaDesc && data.seo?.description) metaDesc.setAttribute('content', data.seo.description);
+    if (metaDesc && data.seo?.description) metaDesc.setAttribute('content', t(data.seo.description));
 
-    // Navbar
     if ($('navMonogram')) $('navMonogram').textContent = brand.monogram || 'EP';
     if ($('navBrand')) $('navBrand').textContent = brand.name || 'LaloLab';
-    if ($('navDomain')) $('navDomain').textContent = brand.domain || 'lalolab.dev';
+    if ($('navDomain')) $('navDomain').textContent = brand.domain || 'www.lalolab.dev';
 
-    // Avatar
-    const avatarFrame = $('avatarFrame');
-    if (avatarFrame) {
-      if (id.avatarUrl) {
-        avatarFrame.innerHTML = '';
-        const img = document.createElement('img');
-        img.src = id.avatarUrl;
-        img.alt = id.fullName || 'Avatar';
-        avatarFrame.appendChild(img);
-        avatarFrame.appendChild(createEl('span', 'avatar-ring'));
-      } else if ($('avatarMonogram')) {
-        $('avatarMonogram').textContent = brand.monogram || 'EP';
-      }
-    }
-
-    // Status
     if ($('statusLabel') && id.status?.label) {
-      $('statusLabel').textContent = id.status.label;
+      $('statusLabel').textContent = t(id.status.label);
     }
     if ($('statusPill') && id.status && id.status.active === false) {
       $('statusPill').style.display = 'none';
     }
 
-    // Identity
-    if ($('heroName')) $('heroName').textContent = id.displayName || id.fullName || 'Eduardo Parra';
-    if ($('verifiedBadge') && id.verified === false) $('verifiedBadge').style.display = 'none';
-    if ($('heroRole')) $('heroRole').textContent = id.role || '';
-    if ($('heroLocation')) $('heroLocation').textContent = id.location || '';
-    if ($('heroHeadline')) $('heroHeadline').textContent = id.headline || '';
-
+    if ($('heroLocation')) $('heroLocation').textContent = t(id.location);
+    if ($('heroHeadline')) $('heroHeadline').textContent = t(id.headline);
     startClock(id.timezone);
 
     // Highlights
@@ -288,34 +391,35 @@
       strip.innerHTML = '';
       data.highlights.forEach((item) => {
         const box = createEl('div', 'highlight-item');
-        box.appendChild(createEl('span', 'highlight-value', item.value));
-        box.appendChild(createEl('span', 'highlight-label', item.label));
+        box.appendChild(createEl('span', 'highlight-value', t(item.value)));
+        box.appendChild(createEl('span', 'highlight-label', t(item.label)));
         strip.appendChild(box);
       });
     }
 
-    // Links (only active, non-placeholder links)
+    // Links
     const links = (Array.isArray(data.links) ? data.links : []).filter(
       (item) => item && item.visible !== false && !item.placeholder && item.url
     );
-    const validCategories = new Set(links.map((l) => l.category).filter(Boolean));
-    if (activeCategory !== 'Todos' && !validCategories.has(activeCategory)) {
-      activeCategory = 'Todos';
+    const validCategories = new Set(links.map((l) => t(l.category)).filter(Boolean));
+    if (activeCategory !== 'ALL' && !validCategories.has(activeCategory)) {
+      activeCategory = 'ALL';
     }
     renderCategoryFilters(links);
     renderLinks(links);
 
     // About & Capabilities
-    if ($('aboutBio')) $('aboutBio').textContent = id.bio || '';
-    if ($('aboutExtended')) $('aboutExtended').textContent = id.extendedBio || '';
+    if ($('aboutBio')) $('aboutBio').textContent = t(id.bio);
+    if ($('aboutExtended')) $('aboutExtended').textContent = t(id.extendedBio);
 
     const capList = $('capabilitiesList');
     if (capList && Array.isArray(data.capabilities)) {
       capList.innerHTML = '';
       data.capabilities.forEach((cap) => {
         const card = createEl('div', 'capability-item');
-        card.appendChild(createEl('h4', '', cap.title));
-        card.appendChild(createEl('p', '', cap.description));
+        if (cap.swatch) card.setAttribute('data-swatch', cap.swatch);
+        card.appendChild(createEl('h4', '', t(cap.title)));
+        card.appendChild(createEl('p', '', t(cap.description)));
         capList.appendChild(card);
       });
     }
@@ -325,7 +429,7 @@
     if (stackWrap && Array.isArray(data.stack)) {
       stackWrap.innerHTML = '';
       data.stack.forEach((tech) => {
-        stackWrap.appendChild(createEl('span', 'stack-tag', tech));
+        stackWrap.appendChild(createEl('span', 'stack-tag', t(tech)));
       });
     }
 
@@ -337,7 +441,7 @@
       : [];
 
     if ($('projectsDomainBadge') && brand.domain) {
-      $('projectsDomainBadge').textContent = `ecosistema · ${brand.domain}`;
+      $('projectsDomainBadge').textContent = `${ui('ecosystemPrefix')} · ${brand.domain}`;
     }
 
     if (projectsGrid) {
@@ -346,31 +450,43 @@
       } else {
         projectsGrid.innerHTML = '';
         visibleProjects.forEach((proj) => {
+          const projName = t(proj.name);
           const card = document.createElement('a');
-          card.className = 'project-card spotlight-card';
+          card.className = 'project-card';
           card.href = proj.url || '#';
           card.target = '_blank';
           card.rel = 'noopener noreferrer';
 
           const upper = createEl('div');
+          if (proj.banner) {
+            const bannerWrap = createEl('div', 'project-banner-wrap');
+            const bannerImg = document.createElement('img');
+            bannerImg.src = proj.banner;
+            bannerImg.alt = projName;
+            bannerImg.loading = 'lazy';
+            bannerWrap.appendChild(bannerImg);
+            upper.appendChild(bannerWrap);
+          }
+
           const top = createEl('div', 'project-top');
           const status = createEl('span', 'project-status');
+          if (proj.swatch) status.setAttribute('data-swatch', proj.swatch);
           status.appendChild(createEl('span', 'status-dot small'));
-          status.appendChild(createEl('span', '', proj.status || 'Activo'));
+          status.appendChild(createEl('span', '', t(proj.status) || 'Activo'));
           const extIcon = createEl('span', 'project-ext-icon');
-          extIcon.innerHTML = `<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>`;
+          extIcon.innerHTML = `<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>`;
           top.appendChild(status);
           top.appendChild(extIcon);
 
           upper.appendChild(top);
-          upper.appendChild(createEl('h3', 'project-title', proj.name));
-          if (proj.tagline) upper.appendChild(createEl('p', 'project-tagline', proj.tagline));
-          if (proj.description) upper.appendChild(createEl('p', 'project-desc', proj.description));
+          upper.appendChild(createEl('h3', 'project-title', projName));
+          if (proj.tagline) upper.appendChild(createEl('p', 'project-tagline', t(proj.tagline)));
+          if (proj.description) upper.appendChild(createEl('p', 'project-desc', t(proj.description)));
 
           const footer = createEl('div', 'project-footer');
           if (Array.isArray(proj.tags) && proj.tags.length) {
             const tagsRow = createEl('div', 'project-tags');
-            proj.tags.forEach((t) => tagsRow.appendChild(createEl('span', 'project-tag', t)));
+            proj.tags.forEach((tag) => tagsRow.appendChild(createEl('span', 'project-tag', t(tag))));
             footer.appendChild(tagsRow);
           }
           if (proj.domain) {
@@ -386,7 +502,7 @@
 
     // Contact
     if ($('contactNote') && contact.availabilityNote) {
-      $('contactNote').textContent = contact.availabilityNote;
+      $('contactNote').textContent = t(contact.availabilityNote);
     }
     const email = contact.email || 'edy21_@outlook.com';
     if ($('contactEmailValue')) $('contactEmailValue').textContent = email;
@@ -395,10 +511,8 @@
     // Footer
     if ($('footerBrand')) $('footerBrand').textContent = brand.name || 'LaloLab';
     if ($('footerCopy')) {
-      $('footerCopy').textContent = `© ${new Date().getFullYear()} ${id.fullName || 'Eduardo Parra'}`;
+      $('footerCopy').textContent = `© ${new Date().getFullYear()} ${id.fullName || 'Eduardo Parra Márquez'}`;
     }
-
-    bindSpotlightEffects();
   }
 
   function initShareModal() {
@@ -443,14 +557,14 @@
     });
     if (modalCopyBtn) {
       modalCopyBtn.addEventListener('click', () => {
-        copyText(getShareUrl(), 'Enlace del perfil copiado');
+        copyText(getShareUrl(), ui('toastProfileLinkCopied'));
       });
     }
 
     const copyPageBtn = $('copyPageBtn');
     if (copyPageBtn) {
       copyPageBtn.addEventListener('click', () => {
-        copyText(getShareUrl(), 'Enlace del perfil copiado');
+        copyText(getShareUrl(), ui('toastProfileLinkCopied'));
       });
     }
 
@@ -458,25 +572,33 @@
     if (copyEmailBtn) {
       copyEmailBtn.addEventListener('click', () => {
         const email = profileData?.contact?.email || 'edy21_@outlook.com';
-        copyText(email, 'Correo copiado al portapapeles');
+        copyText(email, ui('toastEmailCopied'));
       });
     }
   }
 
   async function bootstrap() {
     initTheme();
-    initRevealObserver();
     initShareModal();
-    bindSpotlightEffects();
+
+    const langBtn = $('langToggle');
+    if (langBtn) {
+      langBtn.addEventListener('click', () => {
+        setLanguage(currentLang === 'es' ? 'en' : 'es', true);
+      });
+    }
 
     try {
-      const res = await fetch('/api/profile', { cache: 'no-cache' });
-      if (!res.ok) throw new Error('Error cargando perfil');
+      const res = await fetch(`/api/profile${window.location.search || ''}`, { cache: 'no-cache' });
+      if (!res.ok) throw new Error('Error loading profile');
       const data = await res.json();
-      renderProfile(data);
+      const detectedLang = resolveInitialLang(data._locale);
+      profileData = data;
+      setLanguage(detectedLang, false);
     } catch (err) {
       console.error(err);
-      showToast('Error al cargar los datos del perfil');
+      setLanguage(resolveInitialLang(null), false);
+      showToast(ui('toastProfileError'));
     }
   }
 

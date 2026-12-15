@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 280" width="1200" height="280" role="img" aria-label="MiniDesk — USB Touch Control Deck for Windows">
+  <defs>
+    <clipPath id="outerClip">
+      <rect x="1" y="1" width="1198" height="278" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#outerClip)">
+    <rect x="1" y="1" width="1198" height="278" fill="#FAF8F5"/>
+    <rect x="864" y="46" width="335" height="233" fill="#F3EFE8"/>
+    <line x1="1" y1="46" x2="1199" y2="46" stroke="#E5E0D6" stroke-width="1"/>
+    <line x1="864" y1="46" x2="864" y2="279" stroke="#E5E0D6" stroke-width="1"/>
+  </g>
+  <rect x="1" y="1" width="1198" height="278" rx="16" fill="none" stroke="#E5E0D6" stroke-width="1.5"/>
+
+  <!-- Header strip -->
+  <circle cx="44" cy="23" r="4" fill="#7C7BC4"/>
+  <text x="58" y="27" fill="#7D786F" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">LALOLAB  /  01 · DESKTOP &amp; MOBILE</text>
+  <text x="1156" y="27" text-anchor="end" fill="#7D786F" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">WINDOWS 10/11  ·  ANDROID 7.0+</text>
+
+  <!-- Title & subtitle -->
+  <text x="44" y="118" fill="#1D2024" font-family="'Helvetica Neue', 'Segoe UI', Inter, Arial, sans-serif" font-size="46" font-weight="700" letter-spacing="-1.2">MiniDesk</text>
+  <text x="44" y="156" fill="#5C636E" font-family="'Helvetica Neue', 'Segoe UI', Inter, Arial, sans-serif" font-size="18" font-weight="400">Zero-latency USB touch control deck turning any Android device into a Windows panel.</text>
+  <line x1="44" y1="182" x2="104" y2="182" stroke="#1D2024" stroke-width="2"/>
+
+  <!-- Pastel stack tags -->
+  <g font-family="'Helvetica Neue', 'Segoe UI', Inter, Arial, sans-serif" font-size="13" font-weight="600">
+    <rect x="44" y="206" width="118" height="32" rx="6" fill="#DCDCF4"/>
+    <text x="103" y="226.5" text-anchor="middle" fill="#313063">C# / .NET 10</text>
+
+    <rect x="172" y="206" width="136" height="32" rx="6" fill="#D4E6DC"/>
+    <text x="240" y="226.5" text-anchor="middle" fill="#254636">Kotlin / Android</text>
+
+    <rect x="318" y="206" width="146" height="32" rx="6" fill="#D5E6F3"/>
+    <text x="391" y="226.5" text-anchor="middle" fill="#21445E">USB / ADB Tunnel</text>
+
+    <rect x="474" y="206" width="134" height="32" rx="6" fill="#F5DDD1"/>
+    <text x="541" y="226.5" text-anchor="middle" fill="#693727">Zero Telemetry</text>
+  </g>
+
+  <!-- Right Minimalist Geometric Tablet Deck (centered in x=864..1199, y=46..279 -> center 1031.5, 162.5) -->
+  <rect x="926" y="84" width="212" height="156" rx="18" fill="#FAF8F5" stroke="#DCD7CE" stroke-width="1.5"/>
+  <!-- 2x2 flat pastel touch tiles -->
+  <rect x="944" y="102" width="82" height="54" rx="8" fill="#DCDCF4"/>
+  <polygon points="979,120 979,138 995,129" fill="#313063"/>
+
+  <rect x="1038" y="102" width="82" height="54" rx="8" fill="#D4E6DC"/>
+  <rect x="1054" y="125" width="50" height="6" rx="3" fill="#254636" fill-opacity="0.28"/>
+  <rect x="1054" y="125" width="32" height="6" rx="3" fill="#254636"/>
+
+  <rect x="944" y="168" width="82" height="54" rx="8" fill="#F5DDD1"/>
+  <circle cx="974" cy="188" r="4" fill="#693727"/>
+  <circle cx="994" cy="188" r="4" fill="#693727" fill-opacity="0.45"/>
+  <circle cx="974" cy="204" r="4" fill="#693727" fill-opacity="0.45"/>
+  <circle cx="994" cy="204" r="4" fill="#693727"/>
+
+  <rect x="1038" y="168" width="82" height="54" rx="8" fill="#D5E6F3"/>
+  <polyline points="1052,202 1066,188 1078,196 1094,180 1106,192" fill="none" stroke="#21445E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

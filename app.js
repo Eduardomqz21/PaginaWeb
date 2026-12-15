@@ -37,6 +37,56 @@ function readProfile() {
   return JSON.parse(raw);
 }
 
+const SPANISH_COUNTRIES = new Set([
+  'MX', 'ES', 'AR', 'CO', 'CL', 'PE', 'VE', 'EC', 'GT', 'CU',
+  'BO', 'DO', 'HN', 'PY', 'SV', 'NI', 'CR', 'PA', 'UY', 'PR', 'GQ'
+]);
+
+function pickLangText(val, lang) {
+  if (val === null || val === undefined) return '';
+  if (typeof val === 'string') return val;
+  if (typeof val === 'object') {
+    return val[lang] || val.es || val.en || '';
+  }
+  return String(val);
+}
+
+function detectRequestLocale(req, parsedUrl) {
+  const rawCountry =
+    req.headers['cf-ipcountry'] ||
+    req.headers['x-country-code'] ||
+    req.headers['x-vercel-ip-country'] ||
+    '';
+  const country = String(rawCountry).trim().toUpperCase();
+  const validCountry = /^[A-Z]{2}$/.test(country) && country !== 'XX' && country !== 'T1' ? country : null;
+
+  const queryLang = parsedUrl && parsedUrl.searchParams ? parsedUrl.searchParams.get('lang') : null;
+  if (queryLang === 'es' || queryLang === 'en') {
+    return { lang: queryLang, country: validCountry, source: 'query' };
+  }
+
+  if (validCountry) {
+    return {
+      lang: SPANISH_COUNTRIES.has(validCountry) ? 'es' : 'en',
+      country: validCountry,
+      source: 'geo'
+    };
+  }
+
+  const acceptLang = String(req.headers['accept-language'] || '').toLowerCase();
+  if (acceptLang) {
+    const primary = acceptLang.split(',')[0].trim();
+    if (primary.startsWith('es')) {
+      return { lang: 'es', country: null, source: 'accept-language' };
+    }
+    if (primary) {
+      return { lang: 'en', country: null, source: 'accept-language' };
+    }
+  }
+
+  return { lang: 'es', country: null, source: 'default' };
+}
+
 function escapeVCard(val) {
   return String(val || '')
     .replace(/\\/g, '\\\\')
@@ -45,7 +95,7 @@ function escapeVCard(val) {
     .replace(/,/g, '\\,');
 }
 
-function buildVCard(profile) {
+function buildVCard(profile, lang = 'es') {
   const id = profile.identity || {};
   const contact = profile.contact || {};
   const brand = profile.brand || {};
@@ -54,12 +104,12 @@ function buildVCard(profile) {
     'VERSION:3.0',
     `FN:${escapeVCard(id.fullName || brand.name || 'LaloLab')}`,
     `ORG:${escapeVCard(brand.name || 'LaloLab')}`,
-    `TITLE:${escapeVCard(id.role || '')}`,
+    `TITLE:${escapeVCard(pickLangText(id.role, lang))}`,
     contact.email ? `EMAIL;TYPE=INTERNET,WORK:${escapeVCard(contact.email)}` : null,
     contact.phone ? `TEL;TYPE=CELL:${escapeVCard(contact.phone)}` : null,
     brand.url ? `URL:${escapeVCard(brand.url)}` : null,
-    id.location ? `ADR;TYPE=WORK:;;${escapeVCard(id.location)};;;;` : null,
-    id.headline ? `NOTE:${escapeVCard(id.headline)}` : null,
+    id.location ? `ADR;TYPE=WORK:;;${escapeVCard(pickLangText(id.location, lang))};;;;` : null,
+    id.headline ? `NOTE:${escapeVCard(pickLangText(id.headline, lang))}` : null,
     'END:VCARD'
   ].filter(Boolean);
   return lines.join('\r\n') + '\r\n';
@@ -162,10 +212,19 @@ const server = http.createServer((req, res) => {
     return;
   }
 
+  if (pathname === '/api/locale') {
+    const locale = detectRequestLocale(req, parsedUrl);
+    res.setHeader('Vary', 'CF-IPCountry, Accept-Language');
+    sendCompressed(req, res, 200, 'application/json; charset=utf-8', Buffer.from(JSON.stringify(locale)), 'no-cache');
+    return;
+  }
+
   if (pathname === '/api/profile') {
     try {
       const profile = readProfile();
+      profile._locale = detectRequestLocale(req, parsedUrl);
       const payload = Buffer.from(JSON.stringify(profile));
+      res.setHeader('Vary', 'CF-IPCountry, Accept-Language');
       sendCompressed(req, res, 200, 'application/json; charset=utf-8', payload, 'no-cache');
     } catch (err) {
       const payload = Buffer.from(JSON.stringify({ error: 'No se pudo cargar profile.json', detail: err.message }));
@@ -207,8 +266,10 @@ const server = http.createServer((req, res) => {
   if (pathname === '/vcard.vcf') {
     try {
       const profile = readProfile();
-      const vcf = buildVCard(profile);
+      const locale = detectRequestLocale(req, parsedUrl);
+      const vcf = buildVCard(profile, locale.lang);
       const safeName = (profile.brand?.slug || 'contacto').replace(/[^a-zA-Z0-9_-]/g, '');
+      res.setHeader('Vary', 'CF-IPCountry, Accept-Language');
       res.setHeader('Content-Disposition', `attachment; filename="${safeName}.vcf"`);
       sendCompressed(req, res, 200, 'text/vcard; charset=utf-8', Buffer.from(vcf, 'utf8'), 'no-cache');
     } catch (err) {

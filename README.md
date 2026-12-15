@@ -26,7 +26,8 @@
 ## Key Features
 
 - **Single-File Live Configuration:** All identity details, bio, stack, links, and live project cards live in `data/profile.json` and update immediately on browser refresh without restarting PM2.
-- **Dual Editorial Themes:** Built-in **Obsidian** (dark) and **Porcelain** (light) interface styles in `public/`.
+- **Dual Editorial Themes & Pastel Identity:** Built-in **Warm Alabaster** (light, default) and **Warm Graphite** (dark) modes in `public/`, paired with custom minimalist pastel SVG banners (`public/assets/`).
+- **Geo-Based Auto Language (`ES / EN`):** Automatically detects visitor language via Cloudflare's `CF-IPCountry` header (or `Accept-Language` fallback) and serves localized UI, SVG banners, and `.vcf` cards, plus a manual `ES / EN` navbar toggle.
 - **Dynamic SVG QR Generator:** Real-time crisp vector QR code generation via `/api/qr` using `qrcode`.
 - **Downloadable Digital Contact Card:** One-click `.vcf` contact card export via `/vcard.vcf`.
 - **Production Self-Hosted Setup:** Runs cleanly on Linux behind **PM2** (`lalolab`) and a **Cloudflare Tunnel** (`cf-tunnel-lalolab`) with zero exposed host ports.
@@ -40,9 +41,10 @@
 | Method | Route | Description |
 | :---: | :--- | :--- |
 | `GET` | `/` | Main personal hub and link directory |
-| `GET` | `/api/profile` | Active JSON payload served from `data/profile.json` |
+| `GET` | `/api/profile` | Active JSON payload served from `data/profile.json` + detected `_locale` |
+| `GET` | `/api/locale` | Detected `{ lang, country, source }` from Cloudflare `CF-IPCountry` / `Accept-Language` |
 | `GET` | `/api/qr` | Dynamic SVG QR code generator |
-| `GET` | `/vcard.vcf` | Direct digital contact card download |
+| `GET` | `/vcard.vcf` | Direct digital contact card download (supports `?lang=es|en`) |
 | `GET` | `/health` | Service health check endpoint |
 
 <p align="center">

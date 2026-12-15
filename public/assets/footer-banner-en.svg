@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 104" width="1200" height="104" role="img" aria-label="Let's build something thoughtful and reliable — @Eduardomqz21">
+  <rect x="1" y="1" width="1198" height="102" rx="14" fill="#FAF8F5" stroke="#E5E0D6" stroke-width="1.5"/>
+
+  <text x="44" y="46" fill="#1D2024" font-family="'Helvetica Neue', 'Segoe UI', Inter, Arial, sans-serif" font-size="18.5" font-weight="700">Let's build something thoughtful and reliable.</text>
+  <text x="44" y="72" fill="#5C636E" font-family="'Helvetica Neue', 'Segoe UI', Inter, Arial, sans-serif" font-size="14" font-weight="400">Open to software engineering, networking &amp; infrastructure roles or collaborations.</text>
+
+  <!-- Right editorial index badge -->
+  <rect x="926" y="31" width="230" height="42" rx="8" fill="#F3EFE8" stroke="#E5E0D6" stroke-width="1"/>
+  <rect x="944" y="48.5" width="7" height="7" rx="1.5" fill="#A7CEB8"/>
+  <rect x="956" y="48.5" width="7" height="7" rx="1.5" fill="#BABAE8"/>
+  <rect x="968" y="48.5" width="7" height="7" rx="1.5" fill="#E7BBA7"/>
+  <rect x="980" y="48.5" width="7" height="7" rx="1.5" fill="#AFCDE6"/>
+  <text x="1002" y="56.5" fill="#1D2024" font-family="ui-monospace, 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="600">@Eduardomqz21</text>
+</svg>

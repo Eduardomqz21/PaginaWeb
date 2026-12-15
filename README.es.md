@@ -26,7 +26,8 @@
 ## Características principales
 
 - **Configuración única sin reinicios:** Toda la identidad, biografía, stack, enlaces y proyectos en producción viven en `data/profile.json` y se reflejan al recargar el navegador sin reiniciar PM2.
-- **Temas editoriales Obsidian y Porcelain:** Interfaz en modo oscuro y modo claro dentro de `public/`.
+- **Identidad editorial pastel y doble tema:** Modos **Alabastro Cálido** (claro, predeterminado) y **Grafito Cálido** (oscuro) en `public/`, integrados con banners SVG minimalistas pastel (`public/assets/`).
+- **Detección automática de idioma por ubicación (`ES / EN`):** Detecta el idioma del visitante mediante el encabezado `CF-IPCountry` de Cloudflare (con respaldo `Accept-Language`) para adaptar textos, banners SVG y tarjetas `.vcf`, además de un selector manual `ES / EN`.
 - **Generador dinámico de QR SVG:** Generación vectorial en tiempo real mediante `/api/qr` con `qrcode`.
 - **Tarjeta digital vCard:** Descarga directa de tarjeta de contacto `.vcf` desde `/vcard.vcf`.
 - **Despliegue propio en producción:** Operado en Linux bajo **PM2** (`lalolab`) y túnel **Cloudflare** (`cf-tunnel-lalolab`) sin puertos públicos expuestos.
@@ -40,9 +41,10 @@
 | Método | Ruta | Descripción |
 | :---: | :--- | :--- |
 | `GET` | `/` | Página principal y directorio de enlaces |
-| `GET` | `/api/profile` | JSON activo del perfil (`data/profile.json`) |
+| `GET` | `/api/profile` | JSON activo del perfil (`data/profile.json`) + `_locale` detectado |
+| `GET` | `/api/locale` | Idioma y país detectados (`{ lang, country, source }`) vía `CF-IPCountry` / `Accept-Language` |
 | `GET` | `/api/qr` | Generador dinámico de código QR en formato SVG |
-| `GET` | `/vcard.vcf` | Descarga directa de tarjeta de contacto |
+| `GET` | `/vcard.vcf` | Descarga directa de tarjeta de contacto (soporta `?lang=es|en`) |
 | `GET` | `/health` | Estado del servicio |
 
 <p align="center">
