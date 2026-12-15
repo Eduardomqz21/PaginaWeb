@@ -1,0 +1,189 @@
+{
+  "seo": {
+    "title": "Eduardo Parra · LaloLab — Ingeniería de Software & Enlaces",
+    "description": "Hub personal, proyectos en producción, experiencia y canales oficiales de contacto de Eduardo Parra (LaloLab)."
+  },
+  "brand": {
+    "name": "LaloLab",
+    "slug": "eduardo-parra-lalolab",
+    "monogram": "EP",
+    "domain": "www.lalolab.dev",
+    "url": "https://www.lalolab.dev",
+    "tagline": "Ingeniería de Software · Sistemas & Cloud"
+  },
+  "identity": {
+    "fullName": "Eduardo Parra",
+    "displayName": "Eduardo Parra",
+    "handle": "@lalolab.dev",
+    "role": "Desarrollador Full-Stack & Arquitecto de Sistemas",
+    "headline": "Construyo plataformas web rápidas, sistemas a medida e infraestructura en producción.",
+    "bio": "Apasionado por diseñar software limpio, escalable y pensado para resolver problemas reales. Combino desarrollo full-stack, despliegue en servidores propios y diseño de interfaces de alto nivel.",
+    "extendedBio": "Desde sistemas de punto de venta y plataformas de servicios hasta redes comunitarias e infraestructura auto-hospedada con túneles seguros, cada proyecto está diseñado con obsesión por el detalle, el rendimiento y la experiencia del usuario.",
+    "avatarUrl": "",
+    "verified": true,
+    "status": {
+      "label": "Disponible para proyectos",
+      "active": true
+    },
+    "location": "Jalisco, México",
+    "timezone": "America/Mexico_City"
+  },
+  "highlights": [
+    {
+      "value": "Full-Stack",
+      "label": "Web, APIs & Bases de Datos"
+    },
+    {
+      "value": "Self-Hosted",
+      "label": "Linux, Docker & Cloudflare"
+    },
+    {
+      "value": "End-to-End",
+      "label": "Del concepto a producción"
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "title": "GitHub",
+      "subtitle": "Código fuente, repositorios y arquitectura",
+      "handle": "github.com/tu-usuario",
+      "url": "https://github.com",
+      "category": "Desarrollo",
+      "icon": "github",
+      "accent": "#e2e8f0",
+      "featured": true,
+      "placeholder": true
+    },
+    {
+      "id": "linkedin",
+      "title": "LinkedIn",
+      "subtitle": "Trayectoria profesional y colaboraciones",
+      "handle": "linkedin.com/in/tu-perfil",
+      "url": "https://linkedin.com",
+      "category": "Profesional",
+      "icon": "linkedin",
+      "accent": "#38bdf8",
+      "featured": true,
+      "placeholder": true
+    },
+    {
+      "id": "instagram",
+      "title": "Instagram",
+      "subtitle": "Día a día, proyectos y detrás de cámaras",
+      "handle": "@tu_instagram",
+      "url": "https://instagram.com",
+      "category": "Redes",
+      "icon": "instagram",
+      "accent": "#f472b6",
+      "featured": true,
+      "placeholder": true
+    },
+    {
+      "id": "x",
+      "title": "X / Twitter",
+      "subtitle": "Tecnología, ingeniería y actualizaciones",
+      "handle": "@tu_usuario",
+      "url": "https://x.com",
+      "category": "Redes",
+      "icon": "x",
+      "accent": "#cbd5e1",
+      "featured": false,
+      "placeholder": true
+    },
+    {
+      "id": "whatsapp",
+      "title": "WhatsApp Directo",
+      "subtitle": "Cotizaciones, soporte y contacto rápido",
+      "handle": "Enviar mensaje",
+      "url": "https://wa.me/",
+      "category": "Contacto",
+      "icon": "whatsapp",
+      "accent": "#34d399",
+      "featured": true,
+      "placeholder": true
+    },
+    {
+      "id": "email",
+      "title": "Correo Electrónico",
+      "subtitle": "Propuestas formales y proyectos a medida",
+      "handle": "contacto@lalolab.dev",
+      "url": "mailto:contacto@lalolab.dev",
+      "category": "Contacto",
+      "icon": "mail",
+      "accent": "#a78bfa",
+      "featured": false,
+      "copyValue": "contacto@lalolab.dev",
+      "placeholder": true
+    }
+  ],
+  "capabilities": [
+    {
+      "title": "Aplicaciones Web Modernas",
+      "description": "Interfaces rápidas, responsivas y con estética editorial diseñadas para convertir y durar."
+    },
+    {
+      "title": "Backend, APIs & Sistemas",
+      "description": "Arquitecturas robustas en Node.js y Python con bases de datos relacionales y alta disponibilidad."
+    },
+    {
+      "title": "Infraestructura & DevOps",
+      "description": "Servidores Linux, contenedores Docker, PM2, monitoreo automatizado y túneles Cloudflare Zero Trust."
+    },
+    {
+      "title": "Soluciones a Medida",
+      "description": "Digitalización completa de negocios: puntos de venta, reservas, paneles administrativos y automatización."
+    }
+  ],
+  "stack": [
+    "JavaScript / TypeScript",
+    "Node.js",
+    "Python",
+    "HTML5 & CSS3",
+    "PostgreSQL / MySQL",
+    "Linux Server",
+    "Docker",
+    "Cloudflare Tunnels",
+    "PM2",
+    "Git & CI/CD",
+    "UI / UX Design",
+    "REST APIs"
+  ],
+  "projects": [
+    {
+      "name": "EntreCortes",
+      "tagline": "Plataforma web de gestión y reservas",
+      "description": "Sistema web profesional en producción diseñado para experiencia de cliente ágil y administración centralizada.",
+      "url": "https://EntreCortes.lalolab.dev",
+      "domain": "EntreCortes.lalolab.dev",
+      "status": "En producción",
+      "tags": ["Node.js", "Web App", "Cloudflare"],
+      "visible": true
+    },
+    {
+      "name": "PetMap",
+      "tagline": "Red y mapa comunitario para mascotas",
+      "description": "Aplicación web interactiva enfocada en conectar a la comunidad con reportes, geolocalización y perfiles.",
+      "url": "https://PetMap.lalolab.dev",
+      "domain": "PetMap.lalolab.dev",
+      "status": "En producción",
+      "tags": ["Full-Stack", "Mapas", "Tiempo real"],
+      "visible": true
+    },
+    {
+      "name": "Novedades Ameyalli",
+      "tagline": "Sistema de Punto de Venta e Inventario",
+      "description": "Plataforma integral para control de inventario, ventas rápidas, reportes y operación diaria en negocio.",
+      "url": "https://novedadesameyalli.lalolab.dev",
+      "domain": "novedadesameyalli.lalolab.dev",
+      "status": "En producción",
+      "tags": ["POS", "Node.js", "Producción"],
+      "visible": true
+    }
+  ],
+  "contact": {
+    "email": "contacto@lalolab.dev",
+    "phone": "",
+    "availabilityNote": "Respondo normalmente en menos de 24 horas para nuevos proyectos, consultoría técnica o colaboraciones."
+  }
+}
