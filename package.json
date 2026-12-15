@@ -3,6 +3,8 @@
   "version": "1.0.0",
   "description": "Página personal profesional, hub de enlaces y portafolio de Eduardo Parra (LaloLab)",
   "main": "app.js",
+  "author": "Eduardo Parra Márquez",
+  "license": "MIT",
   "scripts": {
     "start": "node app.js"
   },
