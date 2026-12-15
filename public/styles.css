@@ -80,6 +80,21 @@
   box-sizing: border-box;
 }
 
+img,
+svg {
+  max-width: 100%;
+  height: auto;
+}
+
+.top-anchor {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
 html {
   scroll-behavior: smooth;
   -webkit-font-smoothing: antialiased;
@@ -172,19 +187,18 @@ button {
   gap: 11px;
 }
 
-.brand-monogram {
+.brand-logo {
   width: 36px;
   height: 36px;
-  border-radius: 9px;
+  flex-shrink: 0;
   display: grid;
   place-items: center;
-  font-family: var(--font-display);
-  font-weight: 800;
-  font-size: 13.5px;
-  letter-spacing: -0.02em;
-  background: var(--bg-elevated);
-  border: 1.5px solid var(--border-strong);
-  color: var(--text);
+}
+
+.brand-logo svg {
+  width: 36px;
+  height: 36px;
+  display: block;
 }
 
 .brand-meta {
@@ -312,6 +326,7 @@ button {
   width: 100%;
   border-radius: 16px;
   overflow: hidden;
+  background: var(--bg-elevated);
   box-shadow: var(--shadow-lg);
   margin-bottom: 18px;
 }
@@ -324,8 +339,10 @@ button {
 
 .section-divider {
   width: 100%;
+  margin-inline: auto;
   display: flex;
   align-items: center;
+  justify-content: center;
 }
 
 .section-divider img {
@@ -335,6 +352,7 @@ button {
 }
 
 .footer-banner-wrap {
+  margin-inline: auto;
   margin-bottom: 24px;
 }
 
@@ -893,7 +911,7 @@ button {
   overflow: hidden;
   border: 1px solid var(--border);
   margin-bottom: 14px;
-  background: #faf8f5;
+  background: var(--bg-elevated);
 }
 
 .project-banner-wrap img {

@@ -96,13 +96,52 @@
     }
   };
 
+  const rawAssetVer = document.documentElement.getAttribute('data-asset-version') || '';
+  const ASSET_V = rawAssetVer && rawAssetVer !== '__ASSET_V__' ? rawAssetVer : '';
+
   let profileData = null;
   let currentLang = 'es';
+  let currentTheme = 'light';
   let activeCategory = 'ALL';
   let clockTimer = null;
   let toastTimer = null;
 
   const $ = (id) => document.getElementById(id);
+
+  function withVersion(path) {
+    if (!path || !ASSET_V) return path;
+    const sep = path.includes('?') ? '&' : '?';
+    return `${path}${sep}v=${encodeURIComponent(ASSET_V)}`;
+  }
+
+  function getBannerSuffix() {
+    return currentTheme === 'dark' ? '-dark' : '';
+  }
+
+  function getThemedBannerPath(basePath) {
+    if (!basePath) return '';
+    const suffix = getBannerSuffix();
+    return withVersion(basePath.replace(/\.svg$/i, `${suffix}.svg`));
+  }
+
+  function updateThemeAssets() {
+    const suffix = getBannerSuffix();
+    const heroBanner = $('heroBannerImg');
+    if (heroBanner) {
+      heroBanner.src = withVersion(`/assets/hero-banner-${currentLang}${suffix}.svg`);
+    }
+    const footerBanner = $('footerBannerImg');
+    if (footerBanner) {
+      footerBanner.src = withVersion(`/assets/footer-banner-${currentLang}${suffix}.svg`);
+    }
+    document.querySelectorAll('.section-divider img').forEach((img) => {
+      img.src = withVersion(`/assets/section-divider${suffix}.svg`);
+    });
+    document.querySelectorAll('.project-banner-wrap img[data-banner-base]').forEach((img) => {
+      const base = img.getAttribute('data-banner-base');
+      if (base) img.src = getThemedBannerPath(base);
+    });
+  }
 
   function t(val, lang = currentLang) {
     if (val === null || val === undefined) return '';
@@ -147,11 +186,13 @@
   }
 
   function applyTheme(theme) {
-    document.documentElement.setAttribute('data-theme', theme);
+    currentTheme = theme === 'dark' ? 'dark' : 'light';
+    document.documentElement.setAttribute('data-theme', currentTheme);
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) {
-      meta.setAttribute('content', theme === 'light' ? '#F4F0E9' : '#141619');
+      meta.setAttribute('content', currentTheme === 'light' ? '#F4F0E9' : '#141619');
     }
+    updateThemeAssets();
   }
 
   function initTheme() {
@@ -209,14 +250,7 @@
       opt.classList.toggle('active', opt.getAttribute('data-lang-opt') === lang);
     });
 
-    const heroBanner = $('heroBannerImg');
-    if (heroBanner) {
-      heroBanner.src = `/assets/hero-banner-${lang}.svg`;
-    }
-    const footerBanner = $('footerBannerImg');
-    if (footerBanner) {
-      footerBanner.src = `/assets/footer-banner-${lang}.svg`;
-    }
+    updateThemeAssets();
 
     document.querySelectorAll('.vcard-link').forEach((a) => {
       a.setAttribute('href', `/vcard.vcf?lang=${lang}`);
@@ -461,7 +495,8 @@
           if (proj.banner) {
             const bannerWrap = createEl('div', 'project-banner-wrap');
             const bannerImg = document.createElement('img');
-            bannerImg.src = proj.banner;
+            bannerImg.setAttribute('data-banner-base', proj.banner);
+            bannerImg.src = getThemedBannerPath(proj.banner);
             bannerImg.alt = projName;
             bannerImg.loading = 'lazy';
             bannerWrap.appendChild(bannerImg);
@@ -577,9 +612,22 @@
     }
   }
 
+  function initSmoothTopLinks() {
+    document.querySelectorAll('a[href="#top"]').forEach((link) => {
+      link.addEventListener('click', (e) => {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+        if (window.location.hash) {
+          history.replaceState(null, '', window.location.pathname + window.location.search);
+        }
+      });
+    });
+  }
+
   async function bootstrap() {
     initTheme();
     initShareModal();
+    initSmoothTopLinks();
 
     const langBtn = $('langToggle');
     if (langBtn) {

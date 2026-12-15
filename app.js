@@ -9,6 +9,21 @@ const HOST = process.env.HOST || '0.0.0.0';
 const PUBLIC_DIR = path.join(__dirname, 'public');
 const PROFILE_PATH = path.join(__dirname, 'data', 'profile.json');
 
+function computeAssetVersion() {
+  try {
+    const mtimes = ['styles.css', 'app.js', 'index.html', 'favicon.svg'].map((file) => {
+      const full = path.join(PUBLIC_DIR, file);
+      return fs.existsSync(full) ? Math.floor(fs.statSync(full).mtimeMs) : 0;
+    });
+    const maxMtime = Math.max(...mtimes, 0);
+    return maxMtime > 0 ? maxMtime.toString(36) : Date.now().toString(36);
+  } catch {
+    return Date.now().toString(36);
+  }
+}
+
+const ASSET_VERSION = computeAssetVersion();
+
 const MIME_TYPES = {
   '.html': 'text/html; charset=utf-8',
   '.css': 'text/css; charset=utf-8',
@@ -304,13 +319,21 @@ const server = http.createServer((req, res) => {
     const ext = path.extname(targetFile).toLowerCase();
     const contentType = MIME_TYPES[ext] || 'application/octet-stream';
     const isHtml = ext === '.html';
-    const cacheControl = isHtml ? 'no-cache' : 'public, max-age=3600';
+    const hasVersionQuery = parsedUrl.searchParams.has('v');
+    const cacheControl = isHtml
+      ? 'no-cache, no-store, must-revalidate'
+      : hasVersionQuery
+        ? 'public, max-age=31536000, immutable'
+        : 'public, max-age=300, must-revalidate';
 
     fs.readFile(targetFile, (readErr, data) => {
       if (readErr) {
         sendCompressed(req, res, 500, 'text/plain; charset=utf-8', Buffer.from('Internal Server Error'), 'no-cache');
         return;
       }
+      const payload = isHtml
+        ? Buffer.from(data.toString('utf8').replace(/__ASSET_V__/g, ASSET_VERSION), 'utf8')
+        : data;
       if (req.method === 'HEAD') {
         setSecurityHeaders(res);
         res.setHeader('Content-Type', contentType);
@@ -319,7 +342,7 @@ const server = http.createServer((req, res) => {
         res.end();
         return;
       }
-      sendCompressed(req, res, 200, contentType, data, cacheControl);
+      sendCompressed(req, res, 200, contentType, payload, cacheControl);
     });
   });
 });

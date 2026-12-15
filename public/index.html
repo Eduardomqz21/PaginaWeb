@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="light">
+<html lang="es" data-theme="light" data-asset-version="__ASSET_V__">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -10,22 +10,48 @@
   <meta property="og:description" content="Desarrollo Full-Stack, Redes, Servidores, Seguridad y Proyectos en Producción." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://www.lalolab.dev" />
-  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg?v=__ASSET_V__" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css" />
+  <link rel="stylesheet" href="/styles.css?v=__ASSET_V__" />
 </head>
 <body>
+  <div id="top" class="top-anchor" aria-hidden="true"></div>
   <div class="ambient-bg" aria-hidden="true">
     <div class="ambient-grid"></div>
   </div>
 
   <!-- Sticky Navbar -->
-  <header class="navbar" id="top">
+  <header class="navbar">
     <div class="container nav-inner">
       <a href="#top" class="brand-mark" aria-label="LaloLab">
-        <span class="brand-monogram" id="navMonogram">EP</span>
+        <span class="brand-logo" aria-hidden="true">
+          <svg width="36" height="36" viewBox="0 0 64 64">
+            <defs>
+              <clipPath id="navTL">
+                <rect x="11" y="11" width="19" height="19" rx="4"/>
+              </clipPath>
+              <clipPath id="navBL">
+                <path d="M 11 43.5 A 9.5 9.5 0 0 1 30 43.5 L 30 50 Q 30 53 27 53 L 14 53 Q 11 53 11 50 Z"/>
+              </clipPath>
+            </defs>
+            <rect x="2" y="2" width="60" height="60" rx="16" fill="#FAF8F5" stroke="#E5E0D6" stroke-width="2.2"/>
+            <g clip-path="url(#navTL)">
+              <rect x="11" y="11" width="19" height="19" fill="#B8D9C7"/>
+              <path d="M 11 30 L 11 17 A 13 13 0 0 1 24 30 Z" fill="#FAF8F5"/>
+              <circle cx="25.5" cy="15.5" r="1.6" fill="#1D2024"/>
+            </g>
+            <circle cx="43.5" cy="20.5" r="9.5" fill="#EEC8B8"/>
+            <circle cx="43.5" cy="20.5" r="2.3" fill="#6AA887"/>
+            <g clip-path="url(#navBL)">
+              <rect x="11" y="34" width="19" height="19" fill="#BBD6EB"/>
+              <path d="M 15 53 A 5.5 5.5 0 0 1 26 53 Z" fill="#FAF8F5"/>
+            </g>
+            <rect x="34" y="34" width="19" height="19" rx="4" fill="#C7C7EE"/>
+            <circle cx="43.5" cy="43.5" r="5.5" fill="#F4E9CA"/>
+          </svg>
+        </span>
         <span class="brand-meta">
           <span class="brand-name" id="navBrand">LaloLab</span>
           <span class="brand-domain" id="navDomain">www.lalolab.dev</span>
@@ -70,7 +96,7 @@
     <!-- Minimalist Pastel Hero Banner + Executive Action Strip -->
     <section class="hero" aria-label="Presentación">
       <div class="hero-banner-wrap">
-        <img id="heroBannerImg" src="/assets/hero-banner-es.svg" alt="Eduardo Parra Márquez — LaloLab" />
+        <img id="heroBannerImg" src="/assets/hero-banner-es.svg?v=__ASSET_V__" alt="Eduardo Parra Márquez — LaloLab" />
       </div>
 
       <div class="hero-card surface">
@@ -132,7 +158,7 @@
     </section>
 
     <div class="section-divider" aria-hidden="true">
-      <img src="/assets/section-divider.svg" alt="" />
+      <img src="/assets/section-divider.svg?v=__ASSET_V__" alt="" />
     </div>
 
     <!-- Primary Links Hub -->
@@ -148,7 +174,7 @@
     </section>
 
     <div class="section-divider" aria-hidden="true">
-      <img src="/assets/section-divider.svg" alt="" />
+      <img src="/assets/section-divider.svg?v=__ASSET_V__" alt="" />
     </div>
 
     <!-- About & Capabilities Bento -->
@@ -189,7 +215,7 @@
     </section>
 
     <div class="section-divider" aria-hidden="true">
-      <img src="/assets/section-divider.svg" alt="" />
+      <img src="/assets/section-divider.svg?v=__ASSET_V__" alt="" />
     </div>
 
     <!-- Live Projects Showcase with Custom Pastel Banners -->
@@ -205,7 +231,7 @@
     </section>
 
     <div class="section-divider" aria-hidden="true">
-      <img src="/assets/section-divider.svg" alt="" />
+      <img src="/assets/section-divider.svg?v=__ASSET_V__" alt="" />
     </div>
 
     <!-- Direct Contact Section -->
@@ -237,7 +263,7 @@
   </main>
 
   <div class="footer-banner-wrap container">
-    <img id="footerBannerImg" src="/assets/footer-banner-es.svg" alt="LaloLab — @Eduardomqz21" />
+    <img id="footerBannerImg" src="/assets/footer-banner-es.svg?v=__ASSET_V__" alt="LaloLab — @Eduardomqz21" />
   </div>
 
   <!-- Footer -->
@@ -288,6 +314,6 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="/app.js" defer></script>
+  <script src="/app.js?v=__ASSET_V__" defer></script>
 </body>
 </html>
