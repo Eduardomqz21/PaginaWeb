@@ -102,6 +102,25 @@
       "placeholder": false
     },
     {
+      "id": "linkedin",
+      "title": "LinkedIn",
+      "subtitle": {
+        "es": "Trayectoria profesional y colaboraciones",
+        "en": "Professional background & connections"
+      },
+      "handle": "linkedin.com/in/eduardo-isaias-parra-márquez",
+      "url": "https://www.linkedin.com/in/eduardo-isaias-parra-m%C3%A1rquez-532667456",
+      "category": {
+        "es": "Profesional",
+        "en": "Professional"
+      },
+      "icon": "linkedin",
+      "swatch": "sky",
+      "featured": true,
+      "visible": true,
+      "placeholder": false
+    },
+    {
       "id": "minidesk",
       "title": "MiniDesk",
       "subtitle": {
@@ -164,25 +183,6 @@
       "copyValue": "edy21_@outlook.com",
       "visible": true,
       "placeholder": false
-    },
-    {
-      "id": "linkedin",
-      "title": "LinkedIn",
-      "subtitle": {
-        "es": "Trayectoria profesional y colaboraciones",
-        "en": "Professional background & connections"
-      },
-      "handle": "Próximamente",
-      "url": "https://www.linkedin.com",
-      "category": {
-        "es": "Profesional",
-        "en": "Professional"
-      },
-      "icon": "linkedin",
-      "swatch": "sky",
-      "featured": false,
-      "visible": false,
-      "placeholder": true
     },
     {
       "id": "instagram",
@@ -413,11 +413,11 @@
         "es": "Repositorio didáctico paso a paso desde HTML5, CSS3 y Bootstrap 5 hasta servidores Node.js conectados a MySQL 8.",
         "en": "Step-by-step educational repository walking from HTML5, CSS3 & Bootstrap 5 to Node.js backend integration with MySQL 8."
       },
-      "url": "https://github.com/Eduardomqz21/Tecnologias",
-      "domain": "github.com/Eduardomqz21/Tecnologias",
+      "url": "https://tecnologiasweb.lalolab.dev",
+      "domain": "tecnologiasweb.lalolab.dev",
       "status": {
-        "es": "Guía Open Source",
-        "en": "Open Source Guide"
+        "es": "En producción",
+        "en": "Live in Prod"
       },
       "tags": ["HTML5 / CSS3", "Bootstrap", "MySQL"],
       "visible": true

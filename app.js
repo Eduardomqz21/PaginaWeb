@@ -114,6 +114,9 @@ function buildVCard(profile, lang = 'es') {
   const id = profile.identity || {};
   const contact = profile.contact || {};
   const brand = profile.brand || {};
+  const linkedinLink = (profile.links || []).find(
+    (item) => item && item.id === 'linkedin' && item.visible !== false && item.url
+  );
   const lines = [
     'BEGIN:VCARD',
     'VERSION:3.0',
@@ -123,6 +126,8 @@ function buildVCard(profile, lang = 'es') {
     contact.email ? `EMAIL;TYPE=INTERNET,WORK:${escapeVCard(contact.email)}` : null,
     contact.phone ? `TEL;TYPE=CELL:${escapeVCard(contact.phone)}` : null,
     brand.url ? `URL:${escapeVCard(brand.url)}` : null,
+    linkedinLink ? `URL;TYPE=LinkedIn:${escapeVCard(linkedinLink.url)}` : null,
+    linkedinLink ? `X-SOCIALPROFILE;TYPE=linkedin:${escapeVCard(linkedinLink.url)}` : null,
     id.location ? `ADR;TYPE=WORK:;;${escapeVCard(pickLangText(id.location, lang))};;;;` : null,
     id.headline ? `NOTE:${escapeVCard(pickLangText(id.headline, lang))}` : null,
     'END:VCARD'
@@ -176,6 +181,9 @@ function isAllowedQrTarget(rawUrl) {
       return true;
     }
     if (host === 'github.com' && parsed.pathname.toLowerCase().startsWith('/eduardomqz21')) {
+      return true;
+    }
+    if (host === 'www.linkedin.com' && parsed.pathname.toLowerCase().startsWith('/in/eduardo-isaias-parra-m')) {
       return true;
     }
     return false;
